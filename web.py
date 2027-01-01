@@ -12,7 +12,9 @@ import os
 import subprocess
 import time
 import webbrowser
-from http.server import BaseHTTPRequestHandler, HTTPServer
+import secrets
+from http.cookies import SimpleCookie
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs
 
 import images
@@ -291,15 +293,34 @@ def render_page(game):
 </html>
 """
 
+# Store a separate game for each visitor.
+SESSIONS = {}
 
 class Handler(BaseHTTPRequestHandler):
-    """Serve the game page and a few small form actions."""
+    """Serve a separate game to each visitor."""
 
-    game = Game()  # One shared game, which is enough for this simple project.
+    def get_game(self):
+        cookies = SimpleCookie(self.headers.get("Cookie", ""))
+        session = cookies.get("session_id")
+
+        if session and session.value in SESSIONS:
+            self.session_id = session.value
+        else:
+            self.session_id = secrets.token_urlsafe(32)
+            SESSIONS[self.session_id] = Game()
+
+        return SESSIONS[self.session_id]
+
+    def set_session_cookie(self):
+        self.send_header(
+            "Set-Cookie",
+            f"session_id={self.session_id}; Path=/; HttpOnly; SameSite=Lax"
+        )
 
     def send_html(self, content, status=200):
         body = content.encode("utf-8")
         self.send_response(status)
+        self.set_session_cookie()
         self.send_header("Content-Type", "text/html; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
         self.end_headers()
@@ -327,26 +348,31 @@ class Handler(BaseHTTPRequestHandler):
         if self.path.startswith("/images/"):
             self.send_image()
             return
-        self.send_html(render_page(self.game))
+
+        game = self.get_game()
+        self.send_html(render_page(game))
 
     def do_POST(self):
+        game = self.get_game()
+
         length = int(self.headers.get("Content-Length", 0))
         body = self.rfile.read(length).decode("utf-8")
         form = parse_qs(body)
 
         if self.path == "/guess":
-            self.game.guess(form.get("guess", [""])[0])
-        elif self.path == "/reset":
-            self.game.reset()
+            game.guess(form.get("guess", [""])[0])
 
-        # Redirect after posting so refreshing the page does not guess again.
+        elif self.path == "/reset":
+            game.reset()
+
         self.send_response(303)
+        self.set_session_cookie()
         self.send_header("Location", "/")
         self.end_headers()
 
 
 def main():
-    server = HTTPServer(("0.0.0.0", PORT), Handler)
+    server = ThreadingHTTPServer(("0.0.0.0", PORT), Handler)
     url = f"http://localhost:{PORT}"
     print(f"K-pop Idol Guesser running at {url}")
     print("Press Ctrl+C to stop.")
