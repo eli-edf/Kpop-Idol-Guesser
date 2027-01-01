@@ -1,0 +1,4724 @@
+{
+  "description": "Idol data for the K-pop Idol Guesser.",
+  "source_note": "Every idol has a 'source' field so values can be checked and updated later. Data was checked against Wikipedia and official group/artist profiles on 2026-12-09. Ages are the age on 2026-12-09. Former members are not included. When animal information conflicts, the most commonly used representation is stored.",
+  "position_order": [
+    "leader",
+    "vocalist",
+    "rapper",
+    "dancer",
+    "visual",
+    "maknae"
+  ],
+  "idols": [
+    {
+      "name": "IU",
+      "aliases": [
+        "Lee Ji-eun",
+        "Jieun"
+      ],
+      "gender": "Female",
+      "age": 33,
+      "height": 161,
+      "group": "Solo",
+      "debut_year": 2008,
+      "birthday": "May 16",
+      "company": "EDAM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: IU, accessed 2026-12-04",
+      "notes": "Animal marked unknown because there is no official animal representation."
+    },
+    {
+      "name": "Jimin",
+      "aliases": [
+        "Park Ji-min"
+      ],
+      "gender": "Male",
+      "age": 31,
+      "height": 174,
+      "group": "BTS",
+      "debut_year": 2013,
+      "birthday": "October 13",
+      "company": "BigHit Music",
+      "animal": "Dog",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: BTS, accessed 2026-12-04"
+    },
+    {
+      "name": "Jungkook",
+      "aliases": [
+        "Jeon Jung-kook"
+      ],
+      "gender": "Male",
+      "age": 29,
+      "height": 178,
+      "group": "BTS",
+      "debut_year": 2013,
+      "birthday": "September 1",
+      "company": "BigHit Music",
+      "animal": "Bunny",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer",
+        "maknae"
+      ],
+      "source": "Wikipedia: BTS, accessed 2026-12-04"
+    },
+    {
+      "name": "Suga",
+      "aliases": [
+        "Min Yoon-gi",
+        "Agust D"
+      ],
+      "gender": "Male",
+      "age": 33,
+      "height": 174,
+      "group": "BTS",
+      "debut_year": 2013,
+      "birthday": "March 9",
+      "company": "BigHit Music",
+      "animal": "Cat",
+      "born_in": "South Korea",
+      "position": [
+        "rapper"
+      ],
+      "source": "Wikipedia: BTS, accessed 2026-12-04"
+    },
+    {
+      "name": "RM",
+      "aliases": [
+        "Kim Nam-joon",
+        "Rap Monster"
+      ],
+      "gender": "Male",
+      "age": 32,
+      "height": 181,
+      "group": "BTS",
+      "debut_year": 2013,
+      "birthday": "September 12",
+      "company": "BigHit Music",
+      "animal": "Koala",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "rapper"
+      ],
+      "source": "Wikipedia: BTS, accessed 2026-12-04",
+      "notes": "Animal uses the most commonly cited representation where sources conflict."
+    },
+    {
+      "name": "Jin",
+      "aliases": [
+        "Kim Seok-jin"
+      ],
+      "gender": "Male",
+      "age": 34,
+      "height": 179,
+      "group": "BTS",
+      "debut_year": 2013,
+      "birthday": "December 4",
+      "company": "BigHit Music",
+      "animal": "Hamster",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: BTS, accessed 2026-12-04",
+      "notes": "Animal uses the most commonly cited representation where sources conflict."
+    },
+    {
+      "name": "J-Hope",
+      "aliases": [
+        "Jung Ho-seok",
+        "Jhope"
+      ],
+      "gender": "Male",
+      "age": 32,
+      "height": 177,
+      "group": "BTS",
+      "debut_year": 2013,
+      "birthday": "February 18",
+      "company": "BigHit Music",
+      "animal": "Squirrel",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: BTS, accessed 2026-12-04",
+      "notes": "Animal uses the most commonly cited representation where sources conflict."
+    },
+    {
+      "name": "V",
+      "aliases": [
+        "Kim Tae-hyung",
+        "Taehyung"
+      ],
+      "gender": "Male",
+      "age": 30,
+      "height": 179,
+      "group": "BTS",
+      "debut_year": 2013,
+      "birthday": "December 30",
+      "company": "BigHit Music",
+      "animal": "Tiger",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: BTS, accessed 2026-12-04",
+      "notes": "Animal uses the most commonly cited representation where sources conflict."
+    },
+    {
+      "name": "Lisa",
+      "aliases": [
+        "Lalisa Manobal"
+      ],
+      "gender": "Female",
+      "age": 29,
+      "height": 167,
+      "group": "BLACKPINK",
+      "debut_year": 2016,
+      "birthday": "March 27",
+      "company": "YG Entertainment",
+      "animal": "Cat",
+      "born_in": "Thailand",
+      "position": [
+        "rapper",
+        "dancer",
+        "maknae"
+      ],
+      "source": "Wikipedia: BLACKPINK, accessed 2026-12-04"
+    },
+    {
+      "name": "Jennie",
+      "aliases": [
+        "Jennie Kim"
+      ],
+      "gender": "Female",
+      "age": 30,
+      "height": 163,
+      "group": "BLACKPINK",
+      "debut_year": 2016,
+      "birthday": "January 16",
+      "company": "YG Entertainment",
+      "animal": "Cat",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: BLACKPINK, accessed 2026-12-04",
+      "notes": "Animal uses the most commonly cited representation where sources conflict."
+    },
+    {
+      "name": "Rosé",
+      "aliases": [
+        "Rose",
+        "Roseanne Park",
+        "Park Chaeyoung"
+      ],
+      "gender": "Female",
+      "age": 29,
+      "height": 168,
+      "group": "BLACKPINK",
+      "debut_year": 2016,
+      "birthday": "February 11",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "New Zealand",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: BLACKPINK, accessed 2026-12-04",
+      "notes": "Name uses the accented spelling Rosé; aliases cover Rose and her full name."
+    },
+    {
+      "name": "Jisoo",
+      "aliases": [
+        "Kim Ji-soo"
+      ],
+      "gender": "Female",
+      "age": 31,
+      "height": 162,
+      "group": "BLACKPINK",
+      "debut_year": 2016,
+      "birthday": "January 3",
+      "company": "YG Entertainment",
+      "animal": "Rabbit",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: BLACKPINK, accessed 2026-12-04",
+      "notes": "Animal uses the most commonly cited representation where sources conflict."
+    },
+    {
+      "name": "Taeyeon",
+      "aliases": [
+        "Kim Taeyeon"
+      ],
+      "gender": "Female",
+      "age": 37,
+      "height": 160,
+      "group": "Girls' Generation",
+      "debut_year": 2007,
+      "birthday": "March 9",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: Girls' Generation, accessed 2026-12-04"
+    },
+    {
+      "name": "Sunny",
+      "aliases": [
+        "Lee Soon-kyu"
+      ],
+      "gender": "Female",
+      "age": 37,
+      "height": 158,
+      "group": "Girls' Generation",
+      "debut_year": 2007,
+      "birthday": "May 15",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "United States",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: Girls' Generation, accessed 2026-12-04"
+    },
+    {
+      "name": "Tiffany",
+      "aliases": [
+        "Tiffany Young",
+        "Stephanie Hwang"
+      ],
+      "gender": "Female",
+      "age": 37,
+      "height": 162,
+      "group": "Girls' Generation",
+      "debut_year": 2007,
+      "birthday": "August 1",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "United States",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: Girls' Generation, accessed 2026-12-04"
+    },
+    {
+      "name": "Hyoyeon",
+      "aliases": [
+        "Kim Hyo-yeon"
+      ],
+      "gender": "Female",
+      "age": 37,
+      "height": 160,
+      "group": "Girls' Generation",
+      "debut_year": 2007,
+      "birthday": "September 22",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: Girls' Generation, accessed 2026-12-04"
+    },
+    {
+      "name": "Yuri",
+      "aliases": [
+        "Kwon Yu-ri"
+      ],
+      "gender": "Female",
+      "age": 36,
+      "height": 167,
+      "group": "Girls' Generation",
+      "debut_year": 2007,
+      "birthday": "December 5",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: Girls' Generation, accessed 2026-12-04"
+    },
+    {
+      "name": "Sooyoung",
+      "aliases": [
+        "Choi Soo-young"
+      ],
+      "gender": "Female",
+      "age": 36,
+      "height": 170,
+      "group": "Girls' Generation",
+      "debut_year": 2007,
+      "birthday": "February 10",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: Girls' Generation, accessed 2026-12-04"
+    },
+    {
+      "name": "Yoona",
+      "aliases": [
+        "Im Yoon-ah"
+      ],
+      "gender": "Female",
+      "age": 36,
+      "height": 168,
+      "group": "Girls' Generation",
+      "debut_year": 2007,
+      "birthday": "May 30",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer",
+        "visual"
+      ],
+      "source": "Wikipedia: Girls' Generation, accessed 2026-12-04"
+    },
+    {
+      "name": "Seohyun",
+      "aliases": [
+        "Seo Ju-hyun"
+      ],
+      "gender": "Female",
+      "age": 35,
+      "height": 168,
+      "group": "Girls' Generation",
+      "debut_year": 2007,
+      "birthday": "June 28",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "maknae"
+      ],
+      "source": "Wikipedia: Girls' Generation, accessed 2026-12-04"
+    },
+    {
+      "name": "Hwasa",
+      "aliases": [
+        "Ahn Hye-jin"
+      ],
+      "gender": "Female",
+      "age": 31,
+      "height": 162,
+      "group": "MAMAMOO",
+      "debut_year": 2014,
+      "birthday": "July 23",
+      "company": "RBW",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "maknae"
+      ],
+      "source": "Wikipedia: MAMAMOO, accessed 2026-12-04"
+    },
+    {
+      "name": "Solar",
+      "aliases": [
+        "Kim Yong-sun"
+      ],
+      "gender": "Female",
+      "age": 35,
+      "height": 163,
+      "group": "MAMAMOO",
+      "debut_year": 2014,
+      "birthday": "February 21",
+      "company": "RBW",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: MAMAMOO, accessed 2026-12-04"
+    },
+    {
+      "name": "Moonbyul",
+      "aliases": [
+        "Moon Byul-yi"
+      ],
+      "gender": "Female",
+      "age": 33,
+      "height": 165,
+      "group": "MAMAMOO",
+      "debut_year": 2014,
+      "birthday": "December 22",
+      "company": "RBW",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: MAMAMOO, accessed 2026-12-04"
+    },
+    {
+      "name": "Wheein",
+      "aliases": [
+        "Jung Whee-in"
+      ],
+      "gender": "Female",
+      "age": 31,
+      "height": 162,
+      "group": "MAMAMOO",
+      "debut_year": 2014,
+      "birthday": "April 17",
+      "company": "RBW",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: MAMAMOO, accessed 2026-12-04"
+    },
+    {
+      "name": "Kai",
+      "aliases": [
+        "Kim Jong-in"
+      ],
+      "gender": "Male",
+      "age": 32,
+      "height": 182,
+      "group": "EXO",
+      "debut_year": 2012,
+      "birthday": "January 14",
+      "company": "SM Entertainment",
+      "animal": "Bear",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer",
+        "visual"
+      ],
+      "source": "Wikipedia: EXO, accessed 2026-12-04"
+    },
+    {
+      "name": "Xiumin",
+      "aliases": [
+        "Kim Min-seok"
+      ],
+      "gender": "Male",
+      "age": 36,
+      "height": 172,
+      "group": "EXO",
+      "debut_year": 2012,
+      "birthday": "March 26",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: EXO, accessed 2026-12-04"
+    },
+    {
+      "name": "Suho",
+      "aliases": [
+        "Kim Jun-myeon"
+      ],
+      "gender": "Male",
+      "age": 35,
+      "height": 173,
+      "group": "EXO",
+      "debut_year": 2012,
+      "birthday": "May 22",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: EXO, accessed 2026-12-04"
+    },
+    {
+      "name": "Lay",
+      "aliases": [
+        "Zhang Yixing"
+      ],
+      "gender": "Male",
+      "age": 35,
+      "height": 176,
+      "group": "EXO",
+      "debut_year": 2012,
+      "birthday": "October 7",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "China",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: EXO, accessed 2026-12-04"
+    },
+    {
+      "name": "Baekhyun",
+      "aliases": [
+        "Byun Baek-hyun"
+      ],
+      "gender": "Male",
+      "age": 34,
+      "height": 174,
+      "group": "EXO",
+      "debut_year": 2012,
+      "birthday": "May 6",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: EXO, accessed 2026-12-04"
+    },
+    {
+      "name": "Chen",
+      "aliases": [
+        "Kim Jong-dae"
+      ],
+      "gender": "Male",
+      "age": 34,
+      "height": 173,
+      "group": "EXO",
+      "debut_year": 2012,
+      "birthday": "September 21",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: EXO, accessed 2026-12-04"
+    },
+    {
+      "name": "Chanyeol",
+      "aliases": [
+        "Park Chan-yeol"
+      ],
+      "gender": "Male",
+      "age": 34,
+      "height": 185,
+      "group": "EXO",
+      "debut_year": 2012,
+      "birthday": "November 27",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: EXO, accessed 2026-12-04"
+    },
+    {
+      "name": "D.O.",
+      "aliases": [
+        "Do Kyung-soo",
+        "D.O",
+        "DO"
+      ],
+      "gender": "Male",
+      "age": 33,
+      "height": 173,
+      "group": "EXO",
+      "debut_year": 2012,
+      "birthday": "January 12",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: EXO, accessed 2026-12-04"
+    },
+    {
+      "name": "Sehun",
+      "aliases": [
+        "Oh Se-hun"
+      ],
+      "gender": "Male",
+      "age": 32,
+      "height": 183,
+      "group": "EXO",
+      "debut_year": 2012,
+      "birthday": "April 12",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer",
+        "visual",
+        "maknae"
+      ],
+      "source": "Wikipedia: EXO, accessed 2026-12-04"
+    },
+    {
+      "name": "Felix",
+      "aliases": [
+        "Lee Felix",
+        "Felix Lee"
+      ],
+      "gender": "Male",
+      "age": 26,
+      "height": 171,
+      "group": "Stray Kids",
+      "debut_year": 2018,
+      "birthday": "September 15",
+      "company": "JYP Entertainment",
+      "animal": "Chick",
+      "born_in": "Australia",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: Stray Kids, accessed 2026-12-04",
+      "notes": "Fan representations conflict; the most commonly cited representation is used."
+    },
+    {
+      "name": "Bang Chan",
+      "aliases": [
+        "Christopher Bang"
+      ],
+      "gender": "Male",
+      "age": 29,
+      "height": 171,
+      "group": "Stray Kids",
+      "debut_year": 2018,
+      "birthday": "October 3",
+      "company": "JYP Entertainment",
+      "animal": "Wolf",
+      "born_in": "Australia",
+      "position": [
+        "leader",
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: Stray Kids, accessed 2026-12-04",
+      "notes": "Animal uses the most commonly cited representation where sources conflict."
+    },
+    {
+      "name": "Lee Know",
+      "aliases": [
+        "Lee Min-ho"
+      ],
+      "gender": "Male",
+      "age": 28,
+      "height": 172,
+      "group": "Stray Kids",
+      "debut_year": 2018,
+      "birthday": "October 25",
+      "company": "JYP Entertainment",
+      "animal": "Rabbit",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: Stray Kids, accessed 2026-12-04",
+      "notes": "Animal uses the most commonly cited representation where sources conflict."
+    },
+    {
+      "name": "Changbin",
+      "aliases": [
+        "Seo Chang-bin"
+      ],
+      "gender": "Male",
+      "age": 27,
+      "height": 169,
+      "group": "Stray Kids",
+      "debut_year": 2018,
+      "birthday": "August 11",
+      "company": "JYP Entertainment",
+      "animal": "Pig",
+      "born_in": "South Korea",
+      "position": [
+        "rapper"
+      ],
+      "source": "Wikipedia: Stray Kids, accessed 2026-12-04",
+      "notes": "Animal uses the most commonly cited representation where sources conflict."
+    },
+    {
+      "name": "Hyunjin",
+      "aliases": [
+        "Hwang Hyun-jin"
+      ],
+      "gender": "Male",
+      "age": 26,
+      "height": 179,
+      "group": "Stray Kids",
+      "debut_year": 2018,
+      "birthday": "March 20",
+      "company": "JYP Entertainment",
+      "animal": "Ferret",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer",
+        "visual"
+      ],
+      "source": "Wikipedia: Stray Kids, accessed 2026-12-04",
+      "notes": "Animal uses the most commonly cited representation where sources conflict."
+    },
+    {
+      "name": "Han",
+      "aliases": [
+        "Han Ji-sung",
+        "Jisung"
+      ],
+      "gender": "Male",
+      "age": 26,
+      "height": 169,
+      "group": "Stray Kids",
+      "debut_year": 2018,
+      "birthday": "September 14",
+      "company": "JYP Entertainment",
+      "animal": "Quokka",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: Stray Kids, accessed 2026-12-04",
+      "notes": "Animal uses the most commonly cited representation where sources conflict."
+    },
+    {
+      "name": "Seungmin",
+      "aliases": [
+        "Kim Seung-min"
+      ],
+      "gender": "Male",
+      "age": 26,
+      "height": 178,
+      "group": "Stray Kids",
+      "debut_year": 2018,
+      "birthday": "September 22",
+      "company": "JYP Entertainment",
+      "animal": "Puppy",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: Stray Kids, accessed 2026-12-04",
+      "notes": "Animal uses the most commonly cited representation where sources conflict."
+    },
+    {
+      "name": "I.N",
+      "aliases": [
+        "Yang Jeong-in",
+        "IN"
+      ],
+      "gender": "Male",
+      "age": 25,
+      "height": 172,
+      "group": "Stray Kids",
+      "debut_year": 2018,
+      "birthday": "February 8",
+      "company": "JYP Entertainment",
+      "animal": "Fox",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "maknae"
+      ],
+      "source": "Wikipedia: Stray Kids, accessed 2026-12-04",
+      "notes": "Animal uses the most commonly cited representation where sources conflict."
+    },
+    {
+      "name": "G-Dragon",
+      "aliases": [
+        "Kwon Ji-yong",
+        "GD",
+        "G Dragon"
+      ],
+      "gender": "Male",
+      "age": 38,
+      "height": 177,
+      "group": "BIGBANG",
+      "debut_year": 2006,
+      "birthday": "August 18",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "rapper"
+      ],
+      "source": "Wikipedia: BIGBANG, accessed 2026-12-04",
+      "notes": "Group corrected from Solo to BIGBANG. Animal was the name 'Dragon', not a representation, so it is unknown."
+    },
+    {
+      "name": "Taeyang",
+      "aliases": [
+        "Dong Young-bae",
+        "SOL"
+      ],
+      "gender": "Male",
+      "age": 38,
+      "height": 173,
+      "group": "BIGBANG",
+      "debut_year": 2006,
+      "birthday": "May 18",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: BIGBANG, accessed 2026-12-04"
+    },
+    {
+      "name": "T.O.P",
+      "aliases": [
+        "Choi Seung-hyun",
+        "TOP"
+      ],
+      "gender": "Male",
+      "age": 39,
+      "height": 181,
+      "group": "BIGBANG",
+      "debut_year": 2006,
+      "birthday": "November 4",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper"
+      ],
+      "source": "Wikipedia: BIGBANG, accessed 2026-12-04"
+    },
+    {
+      "name": "Daesung",
+      "aliases": [
+        "Kang Dae-sung",
+        "D-Lite"
+      ],
+      "gender": "Male",
+      "age": 37,
+      "height": 178,
+      "group": "BIGBANG",
+      "debut_year": 2006,
+      "birthday": "April 26",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: BIGBANG, accessed 2026-12-04",
+      "notes": "Maknae is not listed because the original maknae (Seungri) is a former member."
+    },
+    {
+      "name": "Nayeon",
+      "aliases": [],
+      "gender": "Female",
+      "age": 31,
+      "height": 163,
+      "group": "TWICE",
+      "debut_year": 2015,
+      "birthday": "September 22",
+      "company": "JYP Entertainment",
+      "animal": "Bunny",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: TWICE, accessed 2026-12-09"
+    },
+    {
+      "name": "Jeongyeon",
+      "aliases": [],
+      "gender": "Female",
+      "age": 30,
+      "height": 167,
+      "group": "TWICE",
+      "debut_year": 2015,
+      "birthday": "November 1",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: TWICE, accessed 2026-12-09"
+    },
+    {
+      "name": "Momo",
+      "aliases": [],
+      "gender": "Female",
+      "age": 30,
+      "height": 164,
+      "group": "TWICE",
+      "debut_year": 2015,
+      "birthday": "November 9",
+      "company": "JYP Entertainment",
+      "animal": "Raccoon",
+      "born_in": "Japan",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: TWICE, accessed 2026-12-09"
+    },
+    {
+      "name": "Sana",
+      "aliases": [],
+      "gender": "Female",
+      "age": 29,
+      "height": 166,
+      "group": "TWICE",
+      "debut_year": 2015,
+      "birthday": "December 29",
+      "company": "JYP Entertainment",
+      "animal": "Squirrel",
+      "born_in": "Japan",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: TWICE, accessed 2026-12-09"
+    },
+    {
+      "name": "Jihyo",
+      "aliases": [],
+      "gender": "Female",
+      "age": 29,
+      "height": 160,
+      "group": "TWICE",
+      "debut_year": 2015,
+      "birthday": "February 1",
+      "company": "JYP Entertainment",
+      "animal": "Cat",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: TWICE, accessed 2026-12-09"
+    },
+    {
+      "name": "Mina",
+      "aliases": [],
+      "gender": "Female",
+      "age": 29,
+      "height": 163,
+      "group": "TWICE",
+      "debut_year": 2015,
+      "birthday": "March 24",
+      "company": "JYP Entertainment",
+      "animal": "Penguin",
+      "born_in": "Japan",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: TWICE, accessed 2026-12-09"
+    },
+    {
+      "name": "Dahyun",
+      "aliases": [],
+      "gender": "Female",
+      "age": 28,
+      "height": 158,
+      "group": "TWICE",
+      "debut_year": 2015,
+      "birthday": "May 28",
+      "company": "JYP Entertainment",
+      "animal": "Eagle",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: TWICE, accessed 2026-12-09"
+    },
+    {
+      "name": "Chaeyoung",
+      "aliases": [],
+      "gender": "Female",
+      "age": 27,
+      "height": 159,
+      "group": "TWICE",
+      "debut_year": 2015,
+      "birthday": "April 23",
+      "company": "JYP Entertainment",
+      "animal": "Tiger",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: TWICE, accessed 2026-12-09"
+    },
+    {
+      "name": "Tzuyu",
+      "aliases": [],
+      "gender": "Female",
+      "age": 27,
+      "height": 170,
+      "group": "TWICE",
+      "debut_year": 2015,
+      "birthday": "June 14",
+      "company": "JYP Entertainment",
+      "animal": "Deer",
+      "born_in": "Taiwan",
+      "position": [
+        "vocalist",
+        "dancer",
+        "visual",
+        "maknae"
+      ],
+      "source": "Wikipedia: TWICE, accessed 2026-12-09"
+    },
+    {
+      "name": "S.Coups",
+      "aliases": [],
+      "gender": "Male",
+      "age": 31,
+      "height": 178,
+      "group": "SEVENTEEN",
+      "debut_year": 2015,
+      "birthday": "August 8",
+      "company": "Pledis Entertainment",
+      "animal": "Tiger",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "rapper"
+      ],
+      "source": "Wikipedia: SEVENTEEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Jeonghan",
+      "aliases": [],
+      "gender": "Male",
+      "age": 31,
+      "height": 178,
+      "group": "SEVENTEEN",
+      "debut_year": 2015,
+      "birthday": "October 4",
+      "company": "Pledis Entertainment",
+      "animal": "Cat",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: SEVENTEEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Joshua",
+      "aliases": [],
+      "gender": "Male",
+      "age": 30,
+      "height": 177,
+      "group": "SEVENTEEN",
+      "debut_year": 2015,
+      "birthday": "December 30",
+      "company": "Pledis Entertainment",
+      "animal": "unknown",
+      "born_in": "United States",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: SEVENTEEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Jun",
+      "aliases": [],
+      "gender": "Male",
+      "age": 30,
+      "height": 182,
+      "group": "SEVENTEEN",
+      "debut_year": 2015,
+      "birthday": "June 10",
+      "company": "Pledis Entertainment",
+      "animal": "unknown",
+      "born_in": "China",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: SEVENTEEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Hoshi",
+      "aliases": [],
+      "gender": "Male",
+      "age": 30,
+      "height": 177,
+      "group": "SEVENTEEN",
+      "debut_year": 2015,
+      "birthday": "June 15",
+      "company": "Pledis Entertainment",
+      "animal": "Tiger",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: SEVENTEEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Wonwoo",
+      "aliases": [],
+      "gender": "Male",
+      "age": 30,
+      "height": 182,
+      "group": "SEVENTEEN",
+      "debut_year": 2015,
+      "birthday": "July 17",
+      "company": "Pledis Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: SEVENTEEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Woozi",
+      "aliases": [],
+      "gender": "Male",
+      "age": 30,
+      "height": 166,
+      "group": "SEVENTEEN",
+      "debut_year": 2015,
+      "birthday": "November 22",
+      "company": "Pledis Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: SEVENTEEN, accessed 2026-12-09"
+    },
+    {
+      "name": "DK",
+      "aliases": [],
+      "gender": "Male",
+      "age": 29,
+      "height": 179,
+      "group": "SEVENTEEN",
+      "debut_year": 2015,
+      "birthday": "February 18",
+      "company": "Pledis Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: SEVENTEEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Mingyu",
+      "aliases": [],
+      "gender": "Male",
+      "age": 29,
+      "height": 187,
+      "group": "SEVENTEEN",
+      "debut_year": 2015,
+      "birthday": "April 6",
+      "company": "Pledis Entertainment",
+      "animal": "Dog",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "visual"
+      ],
+      "source": "Wikipedia: SEVENTEEN, accessed 2026-12-09"
+    },
+    {
+      "name": "The8",
+      "aliases": [],
+      "gender": "Male",
+      "age": 29,
+      "height": 179,
+      "group": "SEVENTEEN",
+      "debut_year": 2015,
+      "birthday": "November 7",
+      "company": "Pledis Entertainment",
+      "animal": "unknown",
+      "born_in": "China",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: SEVENTEEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Seungkwan",
+      "aliases": [],
+      "gender": "Male",
+      "age": 28,
+      "height": 174,
+      "group": "SEVENTEEN",
+      "debut_year": 2015,
+      "birthday": "January 16",
+      "company": "Pledis Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: SEVENTEEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Vernon",
+      "aliases": [],
+      "gender": "Male",
+      "age": 28,
+      "height": 178,
+      "group": "SEVENTEEN",
+      "debut_year": 2015,
+      "birthday": "February 18",
+      "company": "Pledis Entertainment",
+      "animal": "unknown",
+      "born_in": "United States",
+      "position": [
+        "vocalist",
+        "rapper",
+        "visual"
+      ],
+      "source": "Wikipedia: SEVENTEEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Dino",
+      "aliases": [],
+      "gender": "Male",
+      "age": 27,
+      "height": 178,
+      "group": "SEVENTEEN",
+      "debut_year": 2015,
+      "birthday": "February 11",
+      "company": "Pledis Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer",
+        "maknae"
+      ],
+      "source": "Wikipedia: SEVENTEEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Taeyong",
+      "aliases": [],
+      "gender": "Male",
+      "age": 31,
+      "height": 175,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "July 1",
+      "company": "SM Entertainment",
+      "animal": "Cat",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Johnny",
+      "aliases": [],
+      "gender": "Male",
+      "age": 31,
+      "height": 185,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "February 9",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "United States",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Yuta",
+      "aliases": [],
+      "gender": "Male",
+      "age": 31,
+      "height": 170,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "October 26",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "Japan",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Doyoung",
+      "aliases": [],
+      "gender": "Male",
+      "age": 30,
+      "height": 178,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "February 1",
+      "company": "SM Entertainment",
+      "animal": "Bunny",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Jaehyun",
+      "aliases": [],
+      "gender": "Male",
+      "age": 29,
+      "height": 180,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "February 14",
+      "company": "SM Entertainment",
+      "animal": "Bear",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Jungwoo",
+      "aliases": [],
+      "gender": "Male",
+      "age": 28,
+      "height": 180,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "February 19",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Mark",
+      "aliases": [],
+      "gender": "Male",
+      "age": 27,
+      "height": 176,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "August 2",
+      "company": "SM Entertainment",
+      "animal": "Lion",
+      "born_in": "Canada",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Haechan",
+      "aliases": [],
+      "gender": "Male",
+      "age": 26,
+      "height": 174,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "June 6",
+      "company": "SM Entertainment",
+      "animal": "Bear",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer",
+        "maknae"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Renjun",
+      "aliases": [],
+      "gender": "Male",
+      "age": 26,
+      "height": 171,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "March 23",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "China",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Jeno",
+      "aliases": [],
+      "gender": "Male",
+      "age": 26,
+      "height": 177,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "April 23",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Jaemin",
+      "aliases": [],
+      "gender": "Male",
+      "age": 26,
+      "height": 176,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "August 13",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Chenle",
+      "aliases": [],
+      "gender": "Male",
+      "age": 25,
+      "height": 173,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "November 22",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "China",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Jisung",
+      "aliases": [],
+      "gender": "Male",
+      "age": 24,
+      "height": 180,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "February 5",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer",
+        "maknae"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Kun",
+      "aliases": [],
+      "gender": "Male",
+      "age": 30,
+      "height": 176,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "January 1",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "China",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Ten",
+      "aliases": [],
+      "gender": "Male",
+      "age": 30,
+      "height": 173,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "February 27",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "Thailand",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Winwin",
+      "aliases": [],
+      "gender": "Male",
+      "age": 31,
+      "height": 180,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "October 28",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "China",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Xiaojun",
+      "aliases": [],
+      "gender": "Male",
+      "age": 27,
+      "height": 180,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "August 8",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "China",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Hendery",
+      "aliases": [],
+      "gender": "Male",
+      "age": 27,
+      "height": 177,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "September 28",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "Macau",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Yangyang",
+      "aliases": [],
+      "gender": "Male",
+      "age": 26,
+      "height": 180,
+      "group": "NCT",
+      "debut_year": 2016,
+      "birthday": "October 10",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "Taiwan",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: NCT, accessed 2026-12-09"
+    },
+    {
+      "name": "Yeji",
+      "aliases": [],
+      "gender": "Female",
+      "age": 26,
+      "height": 167,
+      "group": "ITZY",
+      "debut_year": 2019,
+      "birthday": "May 26",
+      "company": "JYP Entertainment",
+      "animal": "Cat",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: ITZY, accessed 2026-12-09"
+    },
+    {
+      "name": "Lia",
+      "aliases": [],
+      "gender": "Female",
+      "age": 26,
+      "height": 165,
+      "group": "ITZY",
+      "debut_year": 2019,
+      "birthday": "July 21",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: ITZY, accessed 2026-12-09"
+    },
+    {
+      "name": "Ryujin",
+      "aliases": [],
+      "gender": "Female",
+      "age": 25,
+      "height": 165,
+      "group": "ITZY",
+      "debut_year": 2019,
+      "birthday": "April 17",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: ITZY, accessed 2026-12-09"
+    },
+    {
+      "name": "Chaeryeong",
+      "aliases": [],
+      "gender": "Female",
+      "age": 25,
+      "height": 168,
+      "group": "ITZY",
+      "debut_year": 2019,
+      "birthday": "June 5",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: ITZY, accessed 2026-12-09"
+    },
+    {
+      "name": "Yuna",
+      "aliases": [],
+      "gender": "Female",
+      "age": 23,
+      "height": 170,
+      "group": "ITZY",
+      "debut_year": 2019,
+      "birthday": "December 9",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer",
+        "maknae"
+      ],
+      "source": "Wikipedia: ITZY, accessed 2026-12-09"
+    },
+    {
+      "name": "Miyeon",
+      "aliases": [],
+      "gender": "Female",
+      "age": 29,
+      "height": 168,
+      "group": "(G)I-DLE",
+      "debut_year": 2018,
+      "birthday": "January 31",
+      "company": "Cube Entertainment",
+      "animal": "Cat",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: (G)I-DLE, accessed 2026-12-09"
+    },
+    {
+      "name": "Minnie",
+      "aliases": [],
+      "gender": "Female",
+      "age": 29,
+      "height": 167,
+      "group": "(G)I-DLE",
+      "debut_year": 2018,
+      "birthday": "October 23",
+      "company": "Cube Entertainment",
+      "animal": "Penguin",
+      "born_in": "Thailand",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: (G)I-DLE, accessed 2026-12-09"
+    },
+    {
+      "name": "Soyeon",
+      "aliases": [],
+      "gender": "Female",
+      "age": 28,
+      "height": 158,
+      "group": "(G)I-DLE",
+      "debut_year": 2018,
+      "birthday": "August 26",
+      "company": "Cube Entertainment",
+      "animal": "Fox",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: (G)I-DLE, accessed 2026-12-09"
+    },
+    {
+      "name": "Yuqi",
+      "aliases": [],
+      "gender": "Female",
+      "age": 27,
+      "height": 162,
+      "group": "(G)I-DLE",
+      "debut_year": 2018,
+      "birthday": "September 23",
+      "company": "Cube Entertainment",
+      "animal": "Rabbit",
+      "born_in": "China",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: (G)I-DLE, accessed 2026-12-09"
+    },
+    {
+      "name": "Shuhua",
+      "aliases": [],
+      "gender": "Female",
+      "age": 26,
+      "height": 161,
+      "group": "(G)I-DLE",
+      "debut_year": 2018,
+      "birthday": "January 6",
+      "company": "Cube Entertainment",
+      "animal": "Dog",
+      "born_in": "Taiwan",
+      "position": [
+        "vocalist",
+        "visual",
+        "maknae"
+      ],
+      "source": "Wikipedia: (G)I-DLE, accessed 2026-12-09"
+    },
+    {
+      "name": "Yujin",
+      "aliases": [
+        "An Yujin"
+      ],
+      "gender": "Female",
+      "age": 23,
+      "height": 173,
+      "group": "IVE",
+      "debut_year": 2021,
+      "birthday": "September 1",
+      "company": "Starship Entertainment",
+      "animal": "Dog",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: IVE, accessed 2026-12-09"
+    },
+    {
+      "name": "Gaeul",
+      "aliases": [],
+      "gender": "Female",
+      "age": 24,
+      "height": 166,
+      "group": "IVE",
+      "debut_year": 2021,
+      "birthday": "September 24",
+      "company": "Starship Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: IVE, accessed 2026-12-09"
+    },
+    {
+      "name": "Rei",
+      "aliases": [],
+      "gender": "Female",
+      "age": 22,
+      "height": 170,
+      "group": "IVE",
+      "debut_year": 2021,
+      "birthday": "February 3",
+      "company": "Starship Entertainment",
+      "animal": "unknown",
+      "born_in": "Japan",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: IVE, accessed 2026-12-09"
+    },
+    {
+      "name": "Wonyoung",
+      "aliases": [],
+      "gender": "Female",
+      "age": 22,
+      "height": 173,
+      "group": "IVE",
+      "debut_year": 2021,
+      "birthday": "August 31",
+      "company": "Starship Entertainment",
+      "animal": "Bunny",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: IVE, accessed 2026-12-09"
+    },
+    {
+      "name": "Liz",
+      "aliases": [],
+      "gender": "Female",
+      "age": 22,
+      "height": 168,
+      "group": "IVE",
+      "debut_year": 2021,
+      "birthday": "November 21",
+      "company": "Starship Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: IVE, accessed 2026-12-09"
+    },
+    {
+      "name": "Leeseo",
+      "aliases": [],
+      "gender": "Female",
+      "age": 19,
+      "height": 165,
+      "group": "IVE",
+      "debut_year": 2021,
+      "birthday": "February 21",
+      "company": "Starship Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "maknae"
+      ],
+      "source": "Wikipedia: IVE, accessed 2026-12-09"
+    },
+    {
+      "name": "Sakura",
+      "aliases": [],
+      "gender": "Female",
+      "age": 28,
+      "height": 163,
+      "group": "LE SSERAFIM",
+      "debut_year": 2022,
+      "birthday": "March 19",
+      "company": "Source Music",
+      "animal": "Cat",
+      "born_in": "Japan",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: LE SSERAFIM, accessed 2026-12-09"
+    },
+    {
+      "name": "Chaewon",
+      "aliases": [],
+      "gender": "Female",
+      "age": 26,
+      "height": 163,
+      "group": "LE SSERAFIM",
+      "debut_year": 2022,
+      "birthday": "August 1",
+      "company": "Source Music",
+      "animal": "Dog",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: LE SSERAFIM, accessed 2026-12-09"
+    },
+    {
+      "name": "Yunjin",
+      "aliases": [],
+      "gender": "Female",
+      "age": 25,
+      "height": 171,
+      "group": "LE SSERAFIM",
+      "debut_year": 2022,
+      "birthday": "October 8",
+      "company": "Source Music",
+      "animal": "Rabbit",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: LE SSERAFIM, accessed 2026-12-09"
+    },
+    {
+      "name": "Kazuha",
+      "aliases": [],
+      "gender": "Female",
+      "age": 23,
+      "height": 174,
+      "group": "LE SSERAFIM",
+      "debut_year": 2022,
+      "birthday": "August 9",
+      "company": "Source Music",
+      "animal": "Swan",
+      "born_in": "Japan",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: LE SSERAFIM, accessed 2026-12-09"
+    },
+    {
+      "name": "Eunchae",
+      "aliases": [],
+      "gender": "Female",
+      "age": 20,
+      "height": 170,
+      "group": "LE SSERAFIM",
+      "debut_year": 2022,
+      "birthday": "November 10",
+      "company": "Source Music",
+      "animal": "Rabbit",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "maknae"
+      ],
+      "source": "Wikipedia: LE SSERAFIM, accessed 2026-12-09"
+    },
+    {
+      "name": "Minji",
+      "aliases": [],
+      "gender": "Female",
+      "age": 22,
+      "height": 170,
+      "group": "NewJeans",
+      "debut_year": 2022,
+      "birthday": "May 7",
+      "company": "ADOR",
+      "animal": "Bear",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: NewJeans, accessed 2026-12-09"
+    },
+    {
+      "name": "Hanni",
+      "aliases": [],
+      "gender": "Female",
+      "age": 22,
+      "height": 162,
+      "group": "NewJeans",
+      "debut_year": 2022,
+      "birthday": "October 6",
+      "company": "ADOR",
+      "animal": "Bunny",
+      "born_in": "Australia",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: NewJeans, accessed 2026-12-09"
+    },
+    {
+      "name": "Danielle",
+      "aliases": [],
+      "gender": "Female",
+      "age": 21,
+      "height": 165,
+      "group": "NewJeans",
+      "debut_year": 2022,
+      "birthday": "April 11",
+      "company": "ADOR",
+      "animal": "Dog",
+      "born_in": "Australia",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: NewJeans, accessed 2026-12-09"
+    },
+    {
+      "name": "Haerin",
+      "aliases": [],
+      "gender": "Female",
+      "age": 20,
+      "height": 165,
+      "group": "NewJeans",
+      "debut_year": 2022,
+      "birthday": "May 15",
+      "company": "ADOR",
+      "animal": "Cat",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: NewJeans, accessed 2026-12-09"
+    },
+    {
+      "name": "Hyein",
+      "aliases": [],
+      "gender": "Female",
+      "age": 18,
+      "height": 170,
+      "group": "NewJeans",
+      "debut_year": 2022,
+      "birthday": "April 21",
+      "company": "ADOR",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "maknae"
+      ],
+      "source": "Wikipedia: NewJeans, accessed 2026-12-09"
+    },
+    {
+      "name": "Karina",
+      "aliases": [],
+      "gender": "Female",
+      "age": 26,
+      "height": 168,
+      "group": "aespa",
+      "debut_year": 2020,
+      "birthday": "April 11",
+      "company": "SM Entertainment",
+      "animal": "Cat",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: aespa, accessed 2026-12-09"
+    },
+    {
+      "name": "Giselle",
+      "aliases": [],
+      "gender": "Female",
+      "age": 26,
+      "height": 164,
+      "group": "aespa",
+      "debut_year": 2020,
+      "birthday": "October 30",
+      "company": "SM Entertainment",
+      "animal": "Dog",
+      "born_in": "Japan",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: aespa, accessed 2026-12-09"
+    },
+    {
+      "name": "Winter",
+      "aliases": [],
+      "gender": "Female",
+      "age": 25,
+      "height": 163,
+      "group": "aespa",
+      "debut_year": 2020,
+      "birthday": "January 1",
+      "company": "SM Entertainment",
+      "animal": "Bunny",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: aespa, accessed 2026-12-09"
+    },
+    {
+      "name": "Ningning",
+      "aliases": [],
+      "gender": "Female",
+      "age": 24,
+      "height": 161,
+      "group": "aespa",
+      "debut_year": 2020,
+      "birthday": "October 23",
+      "company": "SM Entertainment",
+      "animal": "Cat",
+      "born_in": "China",
+      "position": [
+        "vocalist",
+        "maknae"
+      ],
+      "source": "Wikipedia: aespa, accessed 2026-12-09"
+    },
+    {
+      "name": "Irene",
+      "aliases": [],
+      "gender": "Female",
+      "age": 35,
+      "height": 157,
+      "group": "Red Velvet",
+      "debut_year": 2014,
+      "birthday": "March 29",
+      "company": "SM Entertainment",
+      "animal": "Bunny",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: Red Velvet, accessed 2026-12-09"
+    },
+    {
+      "name": "Seulgi",
+      "aliases": [],
+      "gender": "Female",
+      "age": 32,
+      "height": 161,
+      "group": "Red Velvet",
+      "debut_year": 2014,
+      "birthday": "February 10",
+      "company": "SM Entertainment",
+      "animal": "Bear",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: Red Velvet, accessed 2026-12-09"
+    },
+    {
+      "name": "Wendy",
+      "aliases": [],
+      "gender": "Female",
+      "age": 32,
+      "height": 160,
+      "group": "Red Velvet",
+      "debut_year": 2014,
+      "birthday": "February 21",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: Red Velvet, accessed 2026-12-09"
+    },
+    {
+      "name": "Joy",
+      "aliases": [],
+      "gender": "Female",
+      "age": 30,
+      "height": 167,
+      "group": "Red Velvet",
+      "debut_year": 2014,
+      "birthday": "September 3",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: Red Velvet, accessed 2026-12-09"
+    },
+    {
+      "name": "Yeri",
+      "aliases": [],
+      "gender": "Female",
+      "age": 27,
+      "height": 160,
+      "group": "Red Velvet",
+      "debut_year": 2014,
+      "birthday": "March 5",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "maknae"
+      ],
+      "source": "Wikipedia: Red Velvet, accessed 2026-12-09"
+    },
+    {
+      "name": "Soobin",
+      "aliases": [],
+      "gender": "Male",
+      "age": 26,
+      "height": 185,
+      "group": "TOMORROW X TOGETHER",
+      "debut_year": 2019,
+      "birthday": "December 5",
+      "company": "BigHit Music",
+      "animal": "Bunny",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: TOMORROW X TOGETHER, accessed 2026-12-09"
+    },
+    {
+      "name": "Yeonjun",
+      "aliases": [],
+      "gender": "Male",
+      "age": 27,
+      "height": 185,
+      "group": "TOMORROW X TOGETHER",
+      "debut_year": 2019,
+      "birthday": "September 13",
+      "company": "BigHit Music",
+      "animal": "Fox",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: TOMORROW X TOGETHER, accessed 2026-12-09"
+    },
+    {
+      "name": "Beomgyu",
+      "aliases": [],
+      "gender": "Male",
+      "age": 25,
+      "height": 180,
+      "group": "TOMORROW X TOGETHER",
+      "debut_year": 2019,
+      "birthday": "March 13",
+      "company": "BigHit Music",
+      "animal": "Bear",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: TOMORROW X TOGETHER, accessed 2026-12-09"
+    },
+    {
+      "name": "Taehyun",
+      "aliases": [],
+      "gender": "Male",
+      "age": 24,
+      "height": 177,
+      "group": "TOMORROW X TOGETHER",
+      "debut_year": 2019,
+      "birthday": "February 5",
+      "company": "BigHit Music",
+      "animal": "Squirrel",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: TOMORROW X TOGETHER, accessed 2026-12-09"
+    },
+    {
+      "name": "Huening Kai",
+      "aliases": [],
+      "gender": "Male",
+      "age": 24,
+      "height": 183,
+      "group": "TOMORROW X TOGETHER",
+      "debut_year": 2019,
+      "birthday": "August 14",
+      "company": "BigHit Music",
+      "animal": "Penguin",
+      "born_in": "United States",
+      "position": [
+        "vocalist",
+        "maknae"
+      ],
+      "source": "Wikipedia: TOMORROW X TOGETHER, accessed 2026-12-09"
+    },
+    {
+      "name": "Jungwon",
+      "aliases": [],
+      "gender": "Male",
+      "age": 22,
+      "height": 174,
+      "group": "ENHYPEN",
+      "debut_year": 2020,
+      "birthday": "February 9",
+      "company": "BELIFT LAB",
+      "animal": "Cat",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: ENHYPEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Heeseung",
+      "aliases": [],
+      "gender": "Male",
+      "age": 25,
+      "height": 183,
+      "group": "ENHYPEN",
+      "debut_year": 2020,
+      "birthday": "October 15",
+      "company": "BELIFT LAB",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: ENHYPEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Jay",
+      "aliases": [],
+      "gender": "Male",
+      "age": 24,
+      "height": 185,
+      "group": "ENHYPEN",
+      "debut_year": 2020,
+      "birthday": "April 20",
+      "company": "BELIFT LAB",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: ENHYPEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Jake",
+      "aliases": [],
+      "gender": "Male",
+      "age": 24,
+      "height": 178,
+      "group": "ENHYPEN",
+      "debut_year": 2020,
+      "birthday": "November 15",
+      "company": "BELIFT LAB",
+      "animal": "Dog",
+      "born_in": "Australia",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: ENHYPEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Sunghoon",
+      "aliases": [],
+      "gender": "Male",
+      "age": 24,
+      "height": 181,
+      "group": "ENHYPEN",
+      "debut_year": 2020,
+      "birthday": "December 8",
+      "company": "BELIFT LAB",
+      "animal": "Penguin",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer",
+        "visual"
+      ],
+      "source": "Wikipedia: ENHYPEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Sunoo",
+      "aliases": [],
+      "gender": "Male",
+      "age": 23,
+      "height": 177,
+      "group": "ENHYPEN",
+      "debut_year": 2020,
+      "birthday": "June 24",
+      "company": "BELIFT LAB",
+      "animal": "Fox",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: ENHYPEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Ni-ki",
+      "aliases": [],
+      "gender": "Male",
+      "age": 21,
+      "height": 183,
+      "group": "ENHYPEN",
+      "debut_year": 2020,
+      "birthday": "December 9",
+      "company": "BELIFT LAB",
+      "animal": "unknown",
+      "born_in": "Japan",
+      "position": [
+        "rapper",
+        "dancer",
+        "maknae"
+      ],
+      "source": "Wikipedia: ENHYPEN, accessed 2026-12-09"
+    },
+    {
+      "name": "Hongjoong",
+      "aliases": [],
+      "gender": "Male",
+      "age": 28,
+      "height": 172,
+      "group": "ATEEZ",
+      "debut_year": 2018,
+      "birthday": "November 7",
+      "company": "KQ Entertainment",
+      "animal": "Fox",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "rapper"
+      ],
+      "source": "Wikipedia: ATEEZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Seonghwa",
+      "aliases": [],
+      "gender": "Male",
+      "age": 28,
+      "height": 178,
+      "group": "ATEEZ",
+      "debut_year": 2018,
+      "birthday": "April 3",
+      "company": "KQ Entertainment",
+      "animal": "Cat",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: ATEEZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Yunho",
+      "aliases": [],
+      "gender": "Male",
+      "age": 27,
+      "height": 186,
+      "group": "ATEEZ",
+      "debut_year": 2018,
+      "birthday": "March 23",
+      "company": "KQ Entertainment",
+      "animal": "Dog",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: ATEEZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Yeosang",
+      "aliases": [],
+      "gender": "Male",
+      "age": 27,
+      "height": 178,
+      "group": "ATEEZ",
+      "debut_year": 2018,
+      "birthday": "June 15",
+      "company": "KQ Entertainment",
+      "animal": "Bird",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer",
+        "visual"
+      ],
+      "source": "Wikipedia: ATEEZ, accessed 2026-12-09"
+    },
+    {
+      "name": "San",
+      "aliases": [],
+      "gender": "Male",
+      "age": 27,
+      "height": 183,
+      "group": "ATEEZ",
+      "debut_year": 2018,
+      "birthday": "July 10",
+      "company": "KQ Entertainment",
+      "animal": "Cat",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: ATEEZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Mingi",
+      "aliases": [],
+      "gender": "Male",
+      "age": 27,
+      "height": 184,
+      "group": "ATEEZ",
+      "debut_year": 2018,
+      "birthday": "August 9",
+      "company": "KQ Entertainment",
+      "animal": "Bear",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: ATEEZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Wooyoung",
+      "aliases": [],
+      "gender": "Male",
+      "age": 27,
+      "height": 173,
+      "group": "ATEEZ",
+      "debut_year": 2018,
+      "birthday": "November 26",
+      "company": "KQ Entertainment",
+      "animal": "Fox",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: ATEEZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Jongho",
+      "aliases": [],
+      "gender": "Male",
+      "age": 26,
+      "height": 178,
+      "group": "ATEEZ",
+      "debut_year": 2018,
+      "birthday": "October 12",
+      "company": "KQ Entertainment",
+      "animal": "Bear",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "maknae"
+      ],
+      "source": "Wikipedia: ATEEZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Hyunsuk",
+      "aliases": [],
+      "gender": "Male",
+      "age": 27,
+      "height": 171,
+      "group": "TREASURE",
+      "debut_year": 2020,
+      "birthday": "November 21",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "rapper"
+      ],
+      "source": "Wikipedia: TREASURE, accessed 2026-12-09"
+    },
+    {
+      "name": "Jihoon",
+      "aliases": [],
+      "gender": "Male",
+      "age": 26,
+      "height": 178,
+      "group": "TREASURE",
+      "debut_year": 2020,
+      "birthday": "March 14",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: TREASURE, accessed 2026-12-09"
+    },
+    {
+      "name": "Yoshi",
+      "aliases": [],
+      "gender": "Male",
+      "age": 26,
+      "height": 180,
+      "group": "TREASURE",
+      "debut_year": 2020,
+      "birthday": "May 15",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "Japan",
+      "position": [
+        "rapper"
+      ],
+      "source": "Wikipedia: TREASURE, accessed 2026-12-09"
+    },
+    {
+      "name": "Junkyu",
+      "aliases": [],
+      "gender": "Male",
+      "age": 26,
+      "height": 178,
+      "group": "TREASURE",
+      "debut_year": 2020,
+      "birthday": "September 9",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: TREASURE, accessed 2026-12-09"
+    },
+    {
+      "name": "Jaehyuk",
+      "aliases": [],
+      "gender": "Male",
+      "age": 26,
+      "height": 178,
+      "group": "TREASURE",
+      "debut_year": 2020,
+      "birthday": "September 23",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: TREASURE, accessed 2026-12-09"
+    },
+    {
+      "name": "Asahi",
+      "aliases": [],
+      "gender": "Male",
+      "age": 25,
+      "height": 178,
+      "group": "TREASURE",
+      "debut_year": 2020,
+      "birthday": "August 20",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "Japan",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: TREASURE, accessed 2026-12-09"
+    },
+    {
+      "name": "Kim Doyoung",
+      "aliases": [
+        "Doyoung"
+      ],
+      "gender": "Male",
+      "age": 23,
+      "height": 178,
+      "group": "TREASURE",
+      "debut_year": 2020,
+      "birthday": "December 4",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: TREASURE, accessed 2026-12-09"
+    },
+    {
+      "name": "Haruto",
+      "aliases": [],
+      "gender": "Male",
+      "age": 22,
+      "height": 180,
+      "group": "TREASURE",
+      "debut_year": 2020,
+      "birthday": "April 5",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "Japan",
+      "position": [
+        "rapper"
+      ],
+      "source": "Wikipedia: TREASURE, accessed 2026-12-09"
+    },
+    {
+      "name": "Jeongwoo",
+      "aliases": [],
+      "gender": "Male",
+      "age": 21,
+      "height": 177,
+      "group": "TREASURE",
+      "debut_year": 2020,
+      "birthday": "February 13",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: TREASURE, accessed 2026-12-09"
+    },
+    {
+      "name": "Junghwan",
+      "aliases": [],
+      "gender": "Male",
+      "age": 21,
+      "height": 180,
+      "group": "TREASURE",
+      "debut_year": 2020,
+      "birthday": "November 18",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "maknae"
+      ],
+      "source": "Wikipedia: TREASURE, accessed 2026-12-09"
+    },
+    {
+      "name": "Onew",
+      "aliases": [],
+      "gender": "Male",
+      "age": 36,
+      "height": 177,
+      "group": "SHINee",
+      "debut_year": 2008,
+      "birthday": "December 14",
+      "company": "SM Entertainment",
+      "animal": "Chicken",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: SHINee, accessed 2026-12-09"
+    },
+    {
+      "name": "Key",
+      "aliases": [],
+      "gender": "Male",
+      "age": 35,
+      "height": 175,
+      "group": "SHINee",
+      "debut_year": 2008,
+      "birthday": "September 23",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: SHINee, accessed 2026-12-09"
+    },
+    {
+      "name": "Minho",
+      "aliases": [],
+      "gender": "Male",
+      "age": 35,
+      "height": 181,
+      "group": "SHINee",
+      "debut_year": 2008,
+      "birthday": "December 9",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "visual"
+      ],
+      "source": "Wikipedia: SHINee, accessed 2026-12-09"
+    },
+    {
+      "name": "Taemin",
+      "aliases": [],
+      "gender": "Male",
+      "age": 33,
+      "height": 174,
+      "group": "SHINee",
+      "debut_year": 2008,
+      "birthday": "July 18",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer",
+        "maknae"
+      ],
+      "source": "Wikipedia: SHINee, accessed 2026-12-09"
+    },
+    {
+      "name": "Leeteuk",
+      "aliases": [],
+      "gender": "Male",
+      "age": 43,
+      "height": 178,
+      "group": "Super Junior",
+      "debut_year": 2005,
+      "birthday": "July 1",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: Super Junior, accessed 2026-12-09"
+    },
+    {
+      "name": "Heechul",
+      "aliases": [],
+      "gender": "Male",
+      "age": 43,
+      "height": 175,
+      "group": "Super Junior",
+      "debut_year": 2005,
+      "birthday": "July 10",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: Super Junior, accessed 2026-12-09"
+    },
+    {
+      "name": "Yesung",
+      "aliases": [],
+      "gender": "Male",
+      "age": 42,
+      "height": 178,
+      "group": "Super Junior",
+      "debut_year": 2005,
+      "birthday": "August 24",
+      "company": "SM Entertainment",
+      "animal": "Turtle",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: Super Junior, accessed 2026-12-09"
+    },
+    {
+      "name": "Shindong",
+      "aliases": [],
+      "gender": "Male",
+      "age": 41,
+      "height": 178,
+      "group": "Super Junior",
+      "debut_year": 2005,
+      "birthday": "September 28",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: Super Junior, accessed 2026-12-09"
+    },
+    {
+      "name": "Eunhyuk",
+      "aliases": [],
+      "gender": "Male",
+      "age": 40,
+      "height": 176,
+      "group": "Super Junior",
+      "debut_year": 2005,
+      "birthday": "April 4",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: Super Junior, accessed 2026-12-09"
+    },
+    {
+      "name": "Siwon",
+      "aliases": [],
+      "gender": "Male",
+      "age": 40,
+      "height": 183,
+      "group": "Super Junior",
+      "debut_year": 2005,
+      "birthday": "February 10",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: Super Junior, accessed 2026-12-09"
+    },
+    {
+      "name": "Donghae",
+      "aliases": [],
+      "gender": "Male",
+      "age": 40,
+      "height": 175,
+      "group": "Super Junior",
+      "debut_year": 2005,
+      "birthday": "October 15",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: Super Junior, accessed 2026-12-09"
+    },
+    {
+      "name": "Ryeowook",
+      "aliases": [],
+      "gender": "Male",
+      "age": 39,
+      "height": 173,
+      "group": "Super Junior",
+      "debut_year": 2005,
+      "birthday": "June 21",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: Super Junior, accessed 2026-12-09"
+    },
+    {
+      "name": "Kyuhyun",
+      "aliases": [],
+      "gender": "Male",
+      "age": 38,
+      "height": 180,
+      "group": "Super Junior",
+      "debut_year": 2005,
+      "birthday": "February 3",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "maknae"
+      ],
+      "source": "Wikipedia: Super Junior, accessed 2026-12-09"
+    },
+    {
+      "name": "CL",
+      "aliases": [],
+      "gender": "Female",
+      "age": 35,
+      "height": 162,
+      "group": "2NE1",
+      "debut_year": 2009,
+      "birthday": "February 26",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: 2NE1, accessed 2026-12-09"
+    },
+    {
+      "name": "Bom",
+      "aliases": [],
+      "gender": "Female",
+      "age": 42,
+      "height": 165,
+      "group": "2NE1",
+      "debut_year": 2009,
+      "birthday": "March 24",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: 2NE1, accessed 2026-12-09"
+    },
+    {
+      "name": "Dara",
+      "aliases": [],
+      "gender": "Female",
+      "age": 42,
+      "height": 162,
+      "group": "2NE1",
+      "debut_year": 2009,
+      "birthday": "November 12",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: 2NE1, accessed 2026-12-09"
+    },
+    {
+      "name": "Minzy",
+      "aliases": [],
+      "gender": "Female",
+      "age": 32,
+      "height": 161,
+      "group": "2NE1",
+      "debut_year": 2009,
+      "birthday": "January 18",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer",
+        "maknae"
+      ],
+      "source": "Wikipedia: 2NE1, accessed 2026-12-09"
+    },
+    {
+      "name": "Chorong",
+      "aliases": [],
+      "gender": "Female",
+      "age": 35,
+      "height": 165,
+      "group": "Apink",
+      "debut_year": 2011,
+      "birthday": "March 3",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: Apink, accessed 2026-12-09"
+    },
+    {
+      "name": "Bomi",
+      "aliases": [],
+      "gender": "Female",
+      "age": 33,
+      "height": 163,
+      "group": "Apink",
+      "debut_year": 2011,
+      "birthday": "August 13",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: Apink, accessed 2026-12-09"
+    },
+    {
+      "name": "Eunji",
+      "aliases": [],
+      "gender": "Female",
+      "age": 33,
+      "height": 163,
+      "group": "Apink",
+      "debut_year": 2011,
+      "birthday": "August 18",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: Apink, accessed 2026-12-09"
+    },
+    {
+      "name": "Namjoo",
+      "aliases": [],
+      "gender": "Female",
+      "age": 31,
+      "height": 165,
+      "group": "Apink",
+      "debut_year": 2011,
+      "birthday": "April 15",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: Apink, accessed 2026-12-09"
+    },
+    {
+      "name": "Hayoung",
+      "aliases": [],
+      "gender": "Female",
+      "age": 30,
+      "height": 167,
+      "group": "Apink",
+      "debut_year": 2011,
+      "birthday": "July 19",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer",
+        "maknae"
+      ],
+      "source": "Wikipedia: Apink, accessed 2026-12-09"
+    },
+    {
+      "name": "Sowon",
+      "aliases": [],
+      "gender": "Female",
+      "age": 31,
+      "height": 172,
+      "group": "GFRIEND",
+      "debut_year": 2015,
+      "birthday": "December 7",
+      "company": "Source Music",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: GFRIEND, accessed 2026-12-09"
+    },
+    {
+      "name": "Yerin",
+      "aliases": [],
+      "gender": "Female",
+      "age": 30,
+      "height": 168,
+      "group": "GFRIEND",
+      "debut_year": 2015,
+      "birthday": "August 19",
+      "company": "Source Music",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: GFRIEND, accessed 2026-12-09"
+    },
+    {
+      "name": "Eunha",
+      "aliases": [],
+      "gender": "Female",
+      "age": 29,
+      "height": 162,
+      "group": "GFRIEND",
+      "debut_year": 2015,
+      "birthday": "May 30",
+      "company": "Source Music",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: GFRIEND, accessed 2026-12-09"
+    },
+    {
+      "name": "Yuju",
+      "aliases": [],
+      "gender": "Female",
+      "age": 29,
+      "height": 167,
+      "group": "GFRIEND",
+      "debut_year": 2015,
+      "birthday": "October 4",
+      "company": "Source Music",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: GFRIEND, accessed 2026-12-09"
+    },
+    {
+      "name": "SinB",
+      "aliases": [],
+      "gender": "Female",
+      "age": 28,
+      "height": 166,
+      "group": "GFRIEND",
+      "debut_year": 2015,
+      "birthday": "June 3",
+      "company": "Source Music",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: GFRIEND, accessed 2026-12-09"
+    },
+    {
+      "name": "Umji",
+      "aliases": [],
+      "gender": "Female",
+      "age": 28,
+      "height": 163,
+      "group": "GFRIEND",
+      "debut_year": 2015,
+      "birthday": "August 19",
+      "company": "Source Music",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "maknae"
+      ],
+      "source": "Wikipedia: GFRIEND, accessed 2026-12-09"
+    },
+    {
+      "name": "Jiwoong",
+      "aliases": [],
+      "gender": "Male",
+      "age": 27,
+      "height": 178,
+      "group": "ZEROBASEONE",
+      "debut_year": 2023,
+      "birthday": "December 14",
+      "company": "WAKEONE",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: ZEROBASEONE, accessed 2026-12-09"
+    },
+    {
+      "name": "Zhang Hao",
+      "aliases": [],
+      "gender": "Male",
+      "age": 26,
+      "height": 179,
+      "group": "ZEROBASEONE",
+      "debut_year": 2023,
+      "birthday": "July 25",
+      "company": "WAKEONE",
+      "animal": "unknown",
+      "born_in": "China",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: ZEROBASEONE, accessed 2026-12-09"
+    },
+    {
+      "name": "Hanbin",
+      "aliases": [],
+      "gender": "Male",
+      "age": 25,
+      "height": 179,
+      "group": "ZEROBASEONE",
+      "debut_year": 2023,
+      "birthday": "June 13",
+      "company": "WAKEONE",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: ZEROBASEONE, accessed 2026-12-09"
+    },
+    {
+      "name": "Matthew",
+      "aliases": [],
+      "gender": "Male",
+      "age": 24,
+      "height": 177,
+      "group": "ZEROBASEONE",
+      "debut_year": 2023,
+      "birthday": "May 28",
+      "company": "WAKEONE",
+      "animal": "unknown",
+      "born_in": "Canada",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: ZEROBASEONE, accessed 2026-12-09"
+    },
+    {
+      "name": "Taerae",
+      "aliases": [],
+      "gender": "Male",
+      "age": 24,
+      "height": 174,
+      "group": "ZEROBASEONE",
+      "debut_year": 2023,
+      "birthday": "July 14",
+      "company": "WAKEONE",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: ZEROBASEONE, accessed 2026-12-09"
+    },
+    {
+      "name": "Ricky",
+      "aliases": [],
+      "gender": "Male",
+      "age": 22,
+      "height": 177,
+      "group": "ZEROBASEONE",
+      "debut_year": 2023,
+      "birthday": "May 20",
+      "company": "WAKEONE",
+      "animal": "unknown",
+      "born_in": "China",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: ZEROBASEONE, accessed 2026-12-09"
+    },
+    {
+      "name": "Gyuvin",
+      "aliases": [],
+      "gender": "Male",
+      "age": 22,
+      "height": 183,
+      "group": "ZEROBASEONE",
+      "debut_year": 2023,
+      "birthday": "August 30",
+      "company": "WAKEONE",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: ZEROBASEONE, accessed 2026-12-09"
+    },
+    {
+      "name": "Gunwook",
+      "aliases": [],
+      "gender": "Male",
+      "age": 21,
+      "height": 181,
+      "group": "ZEROBASEONE",
+      "debut_year": 2023,
+      "birthday": "January 10",
+      "company": "WAKEONE",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: ZEROBASEONE, accessed 2026-12-09"
+    },
+    {
+      "name": "Han Yujin",
+      "aliases": [
+        "Yujin"
+      ],
+      "gender": "Male",
+      "age": 19,
+      "height": 180,
+      "group": "ZEROBASEONE",
+      "debut_year": 2023,
+      "birthday": "March 20",
+      "company": "WAKEONE",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer",
+        "maknae"
+      ],
+      "source": "Wikipedia: ZEROBASEONE, accessed 2026-12-09"
+    },
+    {
+      "name": "Jay B",
+      "aliases": [
+        "Jaebeom"
+      ],
+      "gender": "Male",
+      "age": 32,
+      "height": 179,
+      "group": "GOT7",
+      "debut_year": 2014,
+      "birthday": "January 6",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: GOT7, accessed 2026-12-09"
+    },
+    {
+      "name": "Mark Tuan",
+      "aliases": [
+        "Mark"
+      ],
+      "gender": "Male",
+      "age": 33,
+      "height": 175,
+      "group": "GOT7",
+      "debut_year": 2014,
+      "birthday": "September 4",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "United States",
+      "position": [
+        "rapper",
+        "visual"
+      ],
+      "source": "Wikipedia: GOT7, accessed 2026-12-09"
+    },
+    {
+      "name": "Jackson",
+      "aliases": [],
+      "gender": "Male",
+      "age": 32,
+      "height": 174,
+      "group": "GOT7",
+      "debut_year": 2014,
+      "birthday": "March 28",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "Hong Kong",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: GOT7, accessed 2026-12-09"
+    },
+    {
+      "name": "Jinyoung",
+      "aliases": [],
+      "gender": "Male",
+      "age": 32,
+      "height": 178,
+      "group": "GOT7",
+      "debut_year": 2014,
+      "birthday": "September 22",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: GOT7, accessed 2026-12-09"
+    },
+    {
+      "name": "Youngjae",
+      "aliases": [],
+      "gender": "Male",
+      "age": 30,
+      "height": 177,
+      "group": "GOT7",
+      "debut_year": 2014,
+      "birthday": "September 17",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: GOT7, accessed 2026-12-09"
+    },
+    {
+      "name": "BamBam",
+      "aliases": [],
+      "gender": "Male",
+      "age": 29,
+      "height": 178,
+      "group": "GOT7",
+      "debut_year": 2014,
+      "birthday": "May 2",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "Thailand",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: GOT7, accessed 2026-12-09"
+    },
+    {
+      "name": "Yugyeom",
+      "aliases": [],
+      "gender": "Male",
+      "age": 29,
+      "height": 182,
+      "group": "GOT7",
+      "debut_year": 2014,
+      "birthday": "November 17",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer",
+        "maknae"
+      ],
+      "source": "Wikipedia: GOT7, accessed 2026-12-09"
+    },
+    {
+      "name": "Shownu",
+      "aliases": [],
+      "gender": "Male",
+      "age": 34,
+      "height": 181,
+      "group": "MONSTA X",
+      "debut_year": 2015,
+      "birthday": "June 18",
+      "company": "Starship Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: MONSTA X, accessed 2026-12-09"
+    },
+    {
+      "name": "Minhyuk",
+      "aliases": [],
+      "gender": "Male",
+      "age": 33,
+      "height": 180,
+      "group": "MONSTA X",
+      "debut_year": 2015,
+      "birthday": "November 3",
+      "company": "Starship Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: MONSTA X, accessed 2026-12-09"
+    },
+    {
+      "name": "Kihyun",
+      "aliases": [],
+      "gender": "Male",
+      "age": 33,
+      "height": 176,
+      "group": "MONSTA X",
+      "debut_year": 2015,
+      "birthday": "November 22",
+      "company": "Starship Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: MONSTA X, accessed 2026-12-09"
+    },
+    {
+      "name": "Hyungwon",
+      "aliases": [],
+      "gender": "Male",
+      "age": 32,
+      "height": 183,
+      "group": "MONSTA X",
+      "debut_year": 2015,
+      "birthday": "January 15",
+      "company": "Starship Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: MONSTA X, accessed 2026-12-09"
+    },
+    {
+      "name": "Joohoney",
+      "aliases": [],
+      "gender": "Male",
+      "age": 32,
+      "height": 178,
+      "group": "MONSTA X",
+      "debut_year": 2015,
+      "birthday": "October 6",
+      "company": "Starship Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper"
+      ],
+      "source": "Wikipedia: MONSTA X, accessed 2026-12-09"
+    },
+    {
+      "name": "I.M",
+      "aliases": [],
+      "gender": "Male",
+      "age": 30,
+      "height": 175,
+      "group": "MONSTA X",
+      "debut_year": 2015,
+      "birthday": "January 26",
+      "company": "Starship Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "maknae"
+      ],
+      "source": "Wikipedia: MONSTA X, accessed 2026-12-09"
+    },
+    {
+      "name": "Yoon",
+      "aliases": [],
+      "gender": "Male",
+      "age": 32,
+      "height": 183,
+      "group": "WINNER",
+      "debut_year": 2014,
+      "birthday": "January 21",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: WINNER, accessed 2026-12-09"
+    },
+    {
+      "name": "Jinu",
+      "aliases": [],
+      "gender": "Male",
+      "age": 35,
+      "height": 177,
+      "group": "WINNER",
+      "debut_year": 2014,
+      "birthday": "September 23",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: WINNER, accessed 2026-12-09"
+    },
+    {
+      "name": "Hoony",
+      "aliases": [],
+      "gender": "Male",
+      "age": 34,
+      "height": 172,
+      "group": "WINNER",
+      "debut_year": 2014,
+      "birthday": "January 11",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: WINNER, accessed 2026-12-09"
+    },
+    {
+      "name": "Mino",
+      "aliases": [],
+      "gender": "Male",
+      "age": 33,
+      "height": 181,
+      "group": "WINNER",
+      "debut_year": 2014,
+      "birthday": "March 30",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: WINNER, accessed 2026-12-09"
+    },
+    {
+      "name": "Bobby",
+      "aliases": [],
+      "gender": "Male",
+      "age": 30,
+      "height": 178,
+      "group": "iKON",
+      "debut_year": 2015,
+      "birthday": "December 21",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper"
+      ],
+      "source": "Wikipedia: iKON, accessed 2026-12-09"
+    },
+    {
+      "name": "Jinhwan",
+      "aliases": [],
+      "gender": "Male",
+      "age": 32,
+      "height": 163,
+      "group": "iKON",
+      "debut_year": 2015,
+      "birthday": "February 7",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: iKON, accessed 2026-12-09"
+    },
+    {
+      "name": "Yunhyeong",
+      "aliases": [],
+      "gender": "Male",
+      "age": 33,
+      "height": 177,
+      "group": "iKON",
+      "debut_year": 2015,
+      "birthday": "August 7",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: iKON, accessed 2026-12-09"
+    },
+    {
+      "name": "Donghyuk",
+      "aliases": [],
+      "gender": "Male",
+      "age": 29,
+      "height": 177,
+      "group": "iKON",
+      "debut_year": 2015,
+      "birthday": "January 4",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: iKON, accessed 2026-12-09"
+    },
+    {
+      "name": "Ju-ne",
+      "aliases": [],
+      "gender": "Male",
+      "age": 29,
+      "height": 182,
+      "group": "iKON",
+      "debut_year": 2015,
+      "birthday": "October 2",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: iKON, accessed 2026-12-09"
+    },
+    {
+      "name": "Chanwoo",
+      "aliases": [],
+      "gender": "Male",
+      "age": 28,
+      "height": 182,
+      "group": "iKON",
+      "debut_year": 2015,
+      "birthday": "January 26",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "maknae"
+      ],
+      "source": "Wikipedia: iKON, accessed 2026-12-09"
+    },
+    {
+      "name": "JiU",
+      "aliases": [],
+      "gender": "Female",
+      "age": 32,
+      "height": 168,
+      "group": "Dreamcatcher",
+      "debut_year": 2017,
+      "birthday": "May 17",
+      "company": "Dreamcatcher Company",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: Dreamcatcher, accessed 2026-12-09"
+    },
+    {
+      "name": "SuA",
+      "aliases": [],
+      "gender": "Female",
+      "age": 32,
+      "height": 168,
+      "group": "Dreamcatcher",
+      "debut_year": 2017,
+      "birthday": "August 10",
+      "company": "Dreamcatcher Company",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: Dreamcatcher, accessed 2026-12-09"
+    },
+    {
+      "name": "Siyeon",
+      "aliases": [],
+      "gender": "Female",
+      "age": 31,
+      "height": 166,
+      "group": "Dreamcatcher",
+      "debut_year": 2017,
+      "birthday": "October 1",
+      "company": "Dreamcatcher Company",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: Dreamcatcher, accessed 2026-12-09"
+    },
+    {
+      "name": "Handong",
+      "aliases": [],
+      "gender": "Female",
+      "age": 30,
+      "height": 168,
+      "group": "Dreamcatcher",
+      "debut_year": 2017,
+      "birthday": "March 26",
+      "company": "Dreamcatcher Company",
+      "animal": "unknown",
+      "born_in": "China",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: Dreamcatcher, accessed 2026-12-09"
+    },
+    {
+      "name": "Yoohyeon",
+      "aliases": [],
+      "gender": "Female",
+      "age": 29,
+      "height": 169,
+      "group": "Dreamcatcher",
+      "debut_year": 2017,
+      "birthday": "January 7",
+      "company": "Dreamcatcher Company",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: Dreamcatcher, accessed 2026-12-09"
+    },
+    {
+      "name": "Dami",
+      "aliases": [],
+      "gender": "Female",
+      "age": 29,
+      "height": 163,
+      "group": "Dreamcatcher",
+      "debut_year": 2017,
+      "birthday": "March 7",
+      "company": "Dreamcatcher Company",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: Dreamcatcher, accessed 2026-12-09"
+    },
+    {
+      "name": "Gahyeon",
+      "aliases": [],
+      "gender": "Female",
+      "age": 27,
+      "height": 163,
+      "group": "Dreamcatcher",
+      "debut_year": 2017,
+      "birthday": "February 3",
+      "company": "Dreamcatcher Company",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "maknae"
+      ],
+      "source": "Wikipedia: Dreamcatcher, accessed 2026-12-09"
+    },
+    {
+      "name": "Lily",
+      "aliases": [],
+      "gender": "Female",
+      "age": 24,
+      "height": 169,
+      "group": "NMIXX",
+      "debut_year": 2022,
+      "birthday": "October 17",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "Australia",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: NMIXX, accessed 2026-12-09"
+    },
+    {
+      "name": "Haewon",
+      "aliases": [],
+      "gender": "Female",
+      "age": 23,
+      "height": 166,
+      "group": "NMIXX",
+      "debut_year": 2022,
+      "birthday": "February 25",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: NMIXX, accessed 2026-12-09"
+    },
+    {
+      "name": "Sullyoon",
+      "aliases": [],
+      "gender": "Female",
+      "age": 22,
+      "height": 168,
+      "group": "NMIXX",
+      "debut_year": 2022,
+      "birthday": "January 26",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: NMIXX, accessed 2026-12-09"
+    },
+    {
+      "name": "BAE",
+      "aliases": [],
+      "gender": "Female",
+      "age": 21,
+      "height": 168,
+      "group": "NMIXX",
+      "debut_year": 2022,
+      "birthday": "December 28",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: NMIXX, accessed 2026-12-09"
+    },
+    {
+      "name": "Jiwoo",
+      "aliases": [],
+      "gender": "Female",
+      "age": 21,
+      "height": 164,
+      "group": "NMIXX",
+      "debut_year": 2022,
+      "birthday": "April 13",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: NMIXX, accessed 2026-12-09"
+    },
+    {
+      "name": "Kyujin",
+      "aliases": [],
+      "gender": "Female",
+      "age": 20,
+      "height": 166,
+      "group": "NMIXX",
+      "debut_year": 2022,
+      "birthday": "May 26",
+      "company": "JYP Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer",
+        "maknae"
+      ],
+      "source": "Wikipedia: NMIXX, accessed 2026-12-09"
+    },
+    {
+      "name": "Ruka",
+      "aliases": [],
+      "gender": "Female",
+      "age": 24,
+      "height": 165,
+      "group": "BABYMONSTER",
+      "debut_year": 2024,
+      "birthday": "March 20",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "Japan",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: BABYMONSTER, accessed 2026-12-09"
+    },
+    {
+      "name": "Pharita",
+      "aliases": [],
+      "gender": "Female",
+      "age": 21,
+      "height": 170,
+      "group": "BABYMONSTER",
+      "debut_year": 2024,
+      "birthday": "August 26",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "Thailand",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: BABYMONSTER, accessed 2026-12-09"
+    },
+    {
+      "name": "Asa",
+      "aliases": [],
+      "gender": "Female",
+      "age": 20,
+      "height": 168,
+      "group": "BABYMONSTER",
+      "debut_year": 2024,
+      "birthday": "January 26",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "Japan",
+      "position": [
+        "rapper"
+      ],
+      "source": "Wikipedia: BABYMONSTER, accessed 2026-12-09"
+    },
+    {
+      "name": "Ahyeon",
+      "aliases": [],
+      "gender": "Female",
+      "age": 19,
+      "height": 167,
+      "group": "BABYMONSTER",
+      "debut_year": 2024,
+      "birthday": "April 11",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: BABYMONSTER, accessed 2026-12-09"
+    },
+    {
+      "name": "Rami",
+      "aliases": [],
+      "gender": "Female",
+      "age": 19,
+      "height": 168,
+      "group": "BABYMONSTER",
+      "debut_year": 2024,
+      "birthday": "October 17",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: BABYMONSTER, accessed 2026-12-09"
+    },
+    {
+      "name": "Rora",
+      "aliases": [],
+      "gender": "Female",
+      "age": 18,
+      "height": 167,
+      "group": "BABYMONSTER",
+      "debut_year": 2024,
+      "birthday": "August 14",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: BABYMONSTER, accessed 2026-12-09"
+    },
+    {
+      "name": "Chiquita",
+      "aliases": [],
+      "gender": "Female",
+      "age": 17,
+      "height": 166,
+      "group": "BABYMONSTER",
+      "debut_year": 2024,
+      "birthday": "February 17",
+      "company": "YG Entertainment",
+      "animal": "unknown",
+      "born_in": "Thailand",
+      "position": [
+        "vocalist",
+        "maknae"
+      ],
+      "source": "Wikipedia: BABYMONSTER, accessed 2026-12-09"
+    },
+    {
+      "name": "Sangyeon",
+      "aliases": [],
+      "gender": "Male",
+      "age": 30,
+      "height": 177,
+      "group": "THE BOYZ",
+      "debut_year": 2017,
+      "birthday": "April 12",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "vocalist"
+      ],
+      "source": "Wikipedia: THE BOYZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Jacob",
+      "aliases": [],
+      "gender": "Male",
+      "age": 29,
+      "height": 176,
+      "group": "THE BOYZ",
+      "debut_year": 2017,
+      "birthday": "May 30",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "Canada",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: THE BOYZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Younghoon",
+      "aliases": [],
+      "gender": "Male",
+      "age": 29,
+      "height": 183,
+      "group": "THE BOYZ",
+      "debut_year": 2017,
+      "birthday": "August 8",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: THE BOYZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Hyunjae",
+      "aliases": [],
+      "gender": "Male",
+      "age": 29,
+      "height": 180,
+      "group": "THE BOYZ",
+      "debut_year": 2017,
+      "birthday": "September 13",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "visual"
+      ],
+      "source": "Wikipedia: THE BOYZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Juyeon",
+      "aliases": [],
+      "gender": "Male",
+      "age": 28,
+      "height": 180,
+      "group": "THE BOYZ",
+      "debut_year": 2017,
+      "birthday": "January 15",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: THE BOYZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Kevin",
+      "aliases": [],
+      "gender": "Male",
+      "age": 28,
+      "height": 176,
+      "group": "THE BOYZ",
+      "debut_year": 2017,
+      "birthday": "February 23",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "Canada",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: THE BOYZ, accessed 2026-12-09"
+    },
+    {
+      "name": "New",
+      "aliases": [
+        "Chanhee"
+      ],
+      "gender": "Male",
+      "age": 28,
+      "height": 177,
+      "group": "THE BOYZ",
+      "debut_year": 2017,
+      "birthday": "April 26",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist"
+      ],
+      "source": "Wikipedia: THE BOYZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Q",
+      "aliases": [
+        "Changmin"
+      ],
+      "gender": "Male",
+      "age": 28,
+      "height": 180,
+      "group": "THE BOYZ",
+      "debut_year": 2017,
+      "birthday": "November 5",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: THE BOYZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Juhaknyeon",
+      "aliases": [],
+      "gender": "Male",
+      "age": 27,
+      "height": 176,
+      "group": "THE BOYZ",
+      "debut_year": 2017,
+      "birthday": "March 9",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: THE BOYZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Sunwoo",
+      "aliases": [],
+      "gender": "Male",
+      "age": 26,
+      "height": 177,
+      "group": "THE BOYZ",
+      "debut_year": 2017,
+      "birthday": "April 12",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "rapper",
+        "maknae"
+      ],
+      "source": "Wikipedia: THE BOYZ, accessed 2026-12-09"
+    },
+    {
+      "name": "Eric",
+      "aliases": [],
+      "gender": "Male",
+      "age": 25,
+      "height": 180,
+      "group": "THE BOYZ",
+      "debut_year": 2017,
+      "birthday": "December 22",
+      "company": "IST Entertainment",
+      "animal": "unknown",
+      "born_in": "United States",
+      "position": [
+        "rapper",
+        "dancer",
+        "maknae"
+      ],
+      "source": "Wikipedia: THE BOYZ, accessed 2026-12-09"
+    },
+    {
+      "name": "BoA",
+      "aliases": [],
+      "gender": "Female",
+      "age": 40,
+      "height": 160,
+      "group": "Solo",
+      "debut_year": 2000,
+      "birthday": "November 5",
+      "company": "SM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: BoA, accessed 2026-12-09"
+    },
+    {
+      "name": "Rain",
+      "aliases": [],
+      "gender": "Male",
+      "age": 44,
+      "height": 184,
+      "group": "Solo",
+      "debut_year": 2002,
+      "birthday": "June 25",
+      "company": "RAIN Company",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: Rain, accessed 2026-12-09"
+    },
+    {
+      "name": "PSY",
+      "aliases": [],
+      "gender": "Male",
+      "age": 48,
+      "height": 172,
+      "group": "Solo",
+      "debut_year": 2001,
+      "birthday": "December 31",
+      "company": "P NATION",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: PSY, accessed 2026-12-09"
+    },
+    {
+      "name": "Sunmi",
+      "aliases": [],
+      "gender": "Female",
+      "age": 34,
+      "height": 167,
+      "group": "Solo",
+      "debut_year": 2007,
+      "birthday": "May 2",
+      "company": "Abyss Company",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: Sunmi, accessed 2026-12-09"
+    },
+    {
+      "name": "Chungha",
+      "aliases": [],
+      "gender": "Female",
+      "age": 30,
+      "height": 161,
+      "group": "Solo",
+      "debut_year": 2016,
+      "birthday": "February 9",
+      "company": "MNH Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "dancer"
+      ],
+      "source": "Wikipedia: Chungha, accessed 2026-12-09"
+    },
+    {
+      "name": "Kang Daniel",
+      "aliases": [],
+      "gender": "Male",
+      "age": 29,
+      "height": 180,
+      "group": "Solo",
+      "debut_year": 2017,
+      "birthday": "December 10",
+      "company": "Konnect Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: Kang Daniel, accessed 2026-12-09"
+    },
+    {
+      "name": "Zico",
+      "aliases": [],
+      "gender": "Male",
+      "age": 34,
+      "height": 181,
+      "group": "Solo",
+      "debut_year": 2011,
+      "birthday": "September 14",
+      "company": "KOZ Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "leader",
+        "rapper"
+      ],
+      "source": "Wikipedia: Zico, accessed 2026-12-09"
+    },
+    {
+      "name": "Jay Park",
+      "aliases": [],
+      "gender": "Male",
+      "age": 39,
+      "height": 170,
+      "group": "Solo",
+      "debut_year": 2008,
+      "birthday": "April 25",
+      "company": "AOMG",
+      "animal": "unknown",
+      "born_in": "United States",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: Jay Park, accessed 2026-12-09"
+    },
+    {
+      "name": "Crush",
+      "aliases": [],
+      "gender": "Male",
+      "age": 34,
+      "height": 175,
+      "group": "Solo",
+      "debut_year": 2012,
+      "birthday": "May 3",
+      "company": "P NATION",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: Crush, accessed 2026-12-09"
+    },
+    {
+      "name": "Dean",
+      "aliases": [],
+      "gender": "Male",
+      "age": 34,
+      "height": 178,
+      "group": "Solo",
+      "debut_year": 2015,
+      "birthday": "November 10",
+      "company": "Universal Music Korea",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper"
+      ],
+      "source": "Wikipedia: Dean, accessed 2026-12-09"
+    },
+    {
+      "name": "Hyuna",
+      "aliases": [],
+      "gender": "Female",
+      "age": 34,
+      "height": 164,
+      "group": "Solo",
+      "debut_year": 2007,
+      "birthday": "June 6",
+      "company": "AT AREA",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: Hyuna, accessed 2026-12-09"
+    },
+    {
+      "name": "Woodz",
+      "aliases": [],
+      "gender": "Male",
+      "age": 30,
+      "height": 183,
+      "group": "Solo",
+      "debut_year": 2014,
+      "birthday": "August 5",
+      "company": "EDAM Entertainment",
+      "animal": "unknown",
+      "born_in": "South Korea",
+      "position": [
+        "vocalist",
+        "rapper",
+        "dancer"
+      ],
+      "source": "Wikipedia: Woodz, accessed 2026-12-09"
+    }
+  ]
+}

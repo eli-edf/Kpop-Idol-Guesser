@@ -1,0 +1,1783 @@
+{
+  "note": "Local idol photos from Wikipedia/Wikimedia Commons, plus a few official profile or concept photos where no suitable free individual photo was available. Each entry records its source and license.",
+  "images": {
+    "Baekhyun": {
+      "file": "images/baekhyun.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Baekhyun",
+      "image_page": "https://commons.wikimedia.org/wiki/File:%ED%95%98%EC%96%80%EB%A8%B8%EB%A6%AC_%EB%B0%B1%ED%98%84_3.jpg",
+      "license": "CC BY 4.0",
+      "artist": "DonutB_56"
+    },
+    "Bang Chan": {
+      "file": "images/bang-chan.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bang_Chan",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Bang_Chan_of_Stray_Kids,_February_23,_2026_(1).png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇"
+    },
+    "Changbin": {
+      "file": "images/changbin.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Changbin",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Changbin_of_Stray_Kids_at_the_40th_Golden_Disc_Awards,_January_10,_2026_(1).png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇"
+    },
+    "Chanyeol": {
+      "file": "images/chanyeol.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chanyeol",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Chanyeol_during_the_Exo_Planet_5_%E2%80%93_Exploration_concert_on_December_2019.jpg",
+      "license": "CC BY 4.0",
+      "artist": "ggbye1127"
+    },
+    "Chen": {
+      "file": "images/chen.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chen_%28singer%29",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Chen_at_Billboard_K_POWER_100_on_August_27,_2024.png",
+      "license": "CC BY 3.0",
+      "artist": "티비텐"
+    },
+    "D.O.": {
+      "file": "images/d-o.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Doh_Kyung-soo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:D.O._at_the_press_conference_of_the_film_Underdog_in_January_2019.png",
+      "license": "CC BY 3.0",
+      "artist": "Dispatch"
+    },
+    "Daesung": {
+      "file": "images/daesung.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Daesung",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Daesung_-_MADE_THE_MOVIE_Premiere.jpg",
+      "license": "CC BY 4.0",
+      "artist": "GOM"
+    },
+    "Felix": {
+      "file": "images/felix.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Felix_%28rapper%29",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Stray_Kids%27_Felix_at_the_Happiz_brand_launch,_13_April_2026_(1).png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇"
+    },
+    "G-Dragon": {
+      "file": "images/g-dragon.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/G-Dragon",
+      "image_page": "https://commons.wikimedia.org/wiki/File:G-Dragon_in_October_2025.jpg",
+      "license": "CC BY 4.0",
+      "artist": "티비텐 TV10"
+    },
+    "Han": {
+      "file": "images/han.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Han_%28musician%29",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Han_of_Stray_Kids_at_the_40th_Golden_Disc_Awards,_January_10,_2026_(1).png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇"
+    },
+    "Hwasa": {
+      "file": "images/hwasa.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hwasa",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Hwasa_in_January_2026.png",
+      "license": "CC BY 4.0",
+      "artist": "TV10"
+    },
+    "Hyoyeon": {
+      "file": "images/hyoyeon.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hyoyeon",
+      "image_page": "https://commons.wikimedia.org/wiki/File:250807_%ED%9A%A8%EC%97%B0_%27%EC%95%85%EB%A7%88%EA%B0%80_%EC%9D%B4%EC%82%AC%EC%99%94%EB%8B%A4%27_VIP_Premiere_02_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "sublimitas_spes"
+    },
+    "Hyunjin": {
+      "file": "images/hyunjin.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hyunjin_%28Stray_Kids_singer%29",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Hyunjin_of_Stray_Kids,_September_24,_2025.png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇"
+    },
+    "I.N": {
+      "file": "images/i-n.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/I.N",
+      "image_page": "https://commons.wikimedia.org/wiki/File:I.N_of_Stray_Kids_at_the_Incheon_Airport,_February_25,_2026_(1).png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇"
+    },
+    "IU": {
+      "file": "images/iu.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/IU_%28entertainer%29",
+      "image_page": "https://commons.wikimedia.org/wiki/File:IU_at_the_Est%C3%A9e_Lauder_launch_event,_26_February_2026_(10).png",
+      "license": "CC BY 4.0",
+      "artist": "티비텐"
+    },
+    "J-Hope": {
+      "file": "images/j-hope.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/J-Hope",
+      "image_page": "https://commons.wikimedia.org/wiki/File:J-Hope_at_W_Korea_Breast_Cancer_Campaign,_15_October_2025.png",
+      "license": "CC BY 4.0",
+      "artist": "TV10"
+    },
+    "Jennie": {
+      "file": "images/jennie.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jennie_%28singer%29",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20260526_Jennie_Kim_04.jpg",
+      "license": "CC BY 4.0",
+      "artist": "티비텐"
+    },
+    "Jimin": {
+      "file": "images/jimin.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jimin",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Jimin_on_the_way_to_SBS_Radio,_31_March_2023_(2).jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇 TV10"
+    },
+    "Jin": {
+      "file": "images/jin.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jin_%28singer%29",
+      "image_page": "https://commons.wikimedia.org/wiki/File:BTS_Jin_at_Maison_Fred,_13_March_2025_04.png",
+      "license": "CC BY 3.0",
+      "artist": "TV 10"
+    },
+    "Jisoo": {
+      "file": "images/jisoo.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jisoo",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Jisoo_at_Boyfriend_on_Demand_press_conference_on_26022026_(12).png",
+      "license": "CC BY 4.0",
+      "artist": "티비텐 TV10"
+    },
+    "Jungkook": {
+      "file": "images/jungkook.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jung_Kook",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Jung_Kook_of_BTS,_February_12,_2026_(1).png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇"
+    },
+    "Kai": {
+      "file": "images/kai.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kai_%28entertainer%2C_born_1994%29",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Marie_Claire_Korea_Mterview_Kai.png",
+      "license": "CC BY 3.0",
+      "artist": "Marie Claire Korea"
+    },
+    "Lay": {
+      "file": "images/lay.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lay_Zhang",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Lay_at_Busan_International_Film_Festival_Opening_Ceremony_on_October_4,_2018_(2)_(derived).jpg",
+      "license": "CC BY 3.0",
+      "artist": "NINE STARS"
+    },
+    "Lee Know": {
+      "file": "images/lee-know.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lee_Know",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Lee_Know_at_the_Gucci_Edit_Room_event,_July_30,_2026_(1).png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇"
+    },
+    "Lisa": {
+      "file": "images/lisa.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lisa_%28rapper%29",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20240314_Lisa_Manoban_07.jpg",
+      "license": "CC BY 3.0",
+      "artist": "티비텐"
+    },
+    "Moonbyul": {
+      "file": "images/moonbyul.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Moonbyul",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Mamamoo_(55536249893).jpg",
+      "license": "CC BY 4.0",
+      "artist": "David Lee"
+    },
+    "RM": {
+      "file": "images/rm.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/RM_%28musician%29",
+      "image_page": "https://commons.wikimedia.org/wiki/File:RM_at_W_Korea_Love_Your_W,_November_2023.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇"
+    },
+    "Rosé": {
+      "file": "images/rose.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ros%C3%A9_%28singer%29",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Blackpink_Ros%C3%A9_Rimowa_1.jpg",
+      "license": "CC BY 3.0",
+      "artist": "TV10"
+    },
+    "Sehun": {
+      "file": "images/sehun.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sehun",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Oh_Se-hun_at_Rimowa_Essential_Poly_Color_Collection_Launch_on_July_5,_2019.png",
+      "license": "CC BY 3.0",
+      "artist": "Dispatch"
+    },
+    "Seohyun": {
+      "file": "images/seohyun.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Seohyun",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Seohyun_at_the_Fact_Music_Awards_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "sublimitas viii"
+    },
+    "Seungmin": {
+      "file": "images/seungmin.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Seungmin",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Seungmin_of_Stray_Kids_at_the_Incheon_Airport,_February_21,_2026_(1).png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇"
+    },
+    "Solar": {
+      "file": "images/solar.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Solar_%28singer%29",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Mamamoo_Solar_(cropped).jpg",
+      "license": "CC BY 4.0",
+      "artist": "David Lee"
+    },
+    "Sooyoung": {
+      "file": "images/sooyoung.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Choi_Soo-young",
+      "image_page": "https://commons.wikimedia.org/wiki/File:250807_%EC%88%98%EC%98%81_%27%EC%95%85%EB%A7%88%EA%B0%80_%EC%9D%B4%EC%82%AC%EC%99%94%EB%8B%A4%27_VIP_Premiere_06_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "sublimitas_spes"
+    },
+    "Suga": {
+      "file": "images/suga.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Suga",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Suga_for_Valentino_and_Marie_Claire_Korea_06.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Marie Claire Korea"
+    },
+    "Suho": {
+      "file": "images/suho.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Suho",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Suho_in_May_2026.png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPit 티비텐"
+    },
+    "Sunny": {
+      "file": "images/sunny.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sunny_%28singer%29",
+      "image_page": "https://commons.wikimedia.org/wiki/File:220728_%EC%86%8C%EB%85%80%EC%8B%9C%EB%8C%80_%EC%8D%A8%EB%8B%88_Sunny_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Spes Sublimitas"
+    },
+    "T.O.P": {
+      "file": "images/t-o-p.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/T.O.P",
+      "image_page": "https://commons.wikimedia.org/wiki/File:T.O.P_-_0.TO.10_in_Seoul_-_2.jpg",
+      "license": "CC BY 4.0",
+      "artist": "Always Be Pretty"
+    },
+    "Taeyang": {
+      "file": "images/taeyang.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Taeyang",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Taeyang_-_MADE_THE_MOVIE_Premiere_(cropped).jpg",
+      "license": "CC BY 4.0",
+      "artist": "File:Taeyang - MADE THE MOVIE Premiere.jpg: GOM\nderivative work: Alexataylor07 (talk)"
+    },
+    "Taeyeon": {
+      "file": "images/taeyeon.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Taeyeon",
+      "image_page": "https://commons.wikimedia.org/wiki/File:250307_Taeyeon_@_-The_Tense-_in_Seoul_Day_1_(54371295597)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Spes Sublimitas from Korea, Republic Of"
+    },
+    "Tiffany": {
+      "file": "images/tiffany.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tiffany_Young",
+      "image_page": "https://commons.wikimedia.org/wiki/File:260215_TIFFANY_@33th_Hanteo_Music_Awards_2025_4_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "sublimitas viii"
+    },
+    "V": {
+      "file": "images/v.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/V_%28singer%29",
+      "image_page": "https://commons.wikimedia.org/wiki/File:BTS%27s_V_20251004_04.jpg",
+      "license": "CC BY 3.0",
+      "artist": "티비텐"
+    },
+    "Wheein": {
+      "file": "images/wheein.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wheein",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Mamamoo_(55535115142).jpg",
+      "license": "CC BY 4.0",
+      "artist": "David Lee"
+    },
+    "Xiumin": {
+      "file": "images/xiumin.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Xiumin",
+      "image_page": "https://commons.wikimedia.org/wiki/File:180811_%EC%97%98%EB%A6%AC%EC%8B%9C%EC%98%A8_%EB%8B%B7_in_%EB%A7%88%EC%B9%B4%EC%98%A4_(%EC%8B%9C%EC%9A%B0%EB%AF%BC)_1.png",
+      "license": "CC BY 4.0",
+      "artist": "Freezing Time (프리징타임)"
+    },
+    "Yoona": {
+      "file": "images/yoona.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lim_Yoona",
+      "image_page": "https://commons.wikimedia.org/wiki/File:260508_YOONA_@_62nd_BAEKSANG_AWARDS_with_GUCCI.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "sublimitas viii"
+    },
+    "Yuri": {
+      "file": "images/yuri.png",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kwon_Yu-ri",
+      "image_page": "https://commons.wikimedia.org/wiki/File:260127_Yuri_@The_King%27s_Warden_VIP_Premier.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Spes Sublimitas"
+    },
+    "Nayeon": {
+      "file": "images/nayeon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Nayeon_251120_1.jpg",
+      "license": "CC BY 4.0",
+      "artist": "티비텐 TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nayeon"
+    },
+    "Jeongyeon": {
+      "file": "images/jeongyeon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:260306_Twice_Hamilton_Jeongyeon_%ED%8A%B8%EC%99%80%EC%9D%B4%EC%8A%A4_%EC%A0%95%EC%97%B0_(5)_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Caroline Charruyer",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jeongyeon"
+    },
+    "Momo": {
+      "file": "images/momo.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:TWICE_MOMO_April_2024.jpg",
+      "license": "CC BY 3.0",
+      "artist": "티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Momo_(singer)"
+    },
+    "Sana": {
+      "file": "images/sana.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:SANA_2026_August.png",
+      "license": "CC BY 4.0",
+      "artist": "Unknown author Unknown author",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sana_(singer)"
+    },
+    "Jihyo": {
+      "file": "images/jihyo.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:082726_Jihyo_at_The_Whoo_photocall_05.jpg",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jihyo"
+    },
+    "Mina": {
+      "file": "images/mina.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20260721_Mina_Myoi_03.jpg",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mina_(Japanese_singer)"
+    },
+    "Dahyun": {
+      "file": "images/dahyun.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:260618_Kim_Dahyun.png",
+      "license": "CC BY 4.0",
+      "artist": "Upload: K-POPit 티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dahyun"
+    },
+    "Chaeyoung": {
+      "file": "images/chaeyoung.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Twice_in_Seattle_2026_-_TWICE._Chaeyoung_(55045248379).jpg",
+      "license": "CC BY 4.0",
+      "artist": "David Lee from Redmond, WA, USA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chaeyoung"
+    },
+    "Tzuyu": {
+      "file": "images/tzuyu.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Twice_in_Seattle_2026_-_TWICE._Tzuyu_(55045325500)_(cropped).jpg",
+      "license": "CC BY 4.0",
+      "artist": "David Lee from Redmond, WA, USA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tzuyu"
+    },
+    "S.Coups": {
+      "file": "images/s-coups.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Glasto24_28_300624_(72_of_545)_(53838093145)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "artist": "Raph_PH",
+      "wikipedia": "https://en.wikipedia.org/wiki/S.Coups"
+    },
+    "Jeonghan": {
+      "file": "images/jeonghan.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Jeonghan_Follow_240330.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Seventeen",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jeonghan"
+    },
+    "Joshua": {
+      "file": "images/joshua.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Joshua_Caratland_2025.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Seventeen",
+      "wikipedia": "https://en.wikipedia.org/wiki/Joshua_(American_singer)"
+    },
+    "Jun": {
+      "file": "images/jun.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Jun_Follow_240330_2.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Seventeen",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jun_(Chinese_entertainer)"
+    },
+    "Hoshi": {
+      "file": "images/hoshi.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:240415_Hoshi.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hoshi_(South_Korean_singer)"
+    },
+    "Wonwoo": {
+      "file": "images/wonwoo.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Wonwoo_Follow_240330.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Seventeen",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wonwoo"
+    },
+    "Woozi": {
+      "file": "images/woozi.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Glasto24_28_300624_(41_of_545)_(53837907513)_(cropped).jpg",
+      "license": "CC BY 2.0",
+      "artist": "Raph_PH",
+      "wikipedia": "https://en.wikipedia.org/wiki/Woozi"
+    },
+    "DK": {
+      "file": "images/dk.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:DK_Follow_240330.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Seventeen",
+      "wikipedia": "https://en.wikipedia.org/wiki/DK_(singer)"
+    },
+    "Mingyu": {
+      "file": "images/mingyu.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Mingyu_Bvlgari_240314.png",
+      "license": "CC BY 3.0",
+      "artist": "TV Ten",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mingyu"
+    },
+    "The8": {
+      "file": "images/the8.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:The8_231118.png",
+      "license": "CC BY 3.0",
+      "artist": "Seventeen / Pledis",
+      "wikipedia": "https://en.wikipedia.org/wiki/The8"
+    },
+    "Seungkwan": {
+      "file": "images/seungkwan.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Seungkwan_Caratland_2025.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Seventeen",
+      "wikipedia": "https://en.wikipedia.org/wiki/Seungkwan"
+    },
+    "Vernon": {
+      "file": "images/vernon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Vernon_Follow_240330_2.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Seventeen",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vernon_(rapper)"
+    },
+    "Dino": {
+      "file": "images/dino.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Dino_Right_Here_241210.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Seventeen",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dino_(South_Korean_singer)"
+    },
+    "Taeyong": {
+      "file": "images/taeyong.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20231006_Taeyong_(NCT).jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lee_Tae-yong"
+    },
+    "Johnny": {
+      "file": "images/johnny.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Johnny_Suh_at_thombrowne20_231020.png",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Johnny_(singer)"
+    },
+    "Yuta": {
+      "file": "images/yuta.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20231006_Yuta_(NCT).jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yuta_(Japanese_singer)"
+    },
+    "Doyoung": {
+      "file": "images/doyoung.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20231006_Doyoung_(NCT).jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Doyoung_(singer)"
+    },
+    "Jaehyun": {
+      "file": "images/jaehyun.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20260619_JAEHYUN_%EC%A0%95%EC%9E%AC%ED%98%84_01.jpg",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jaehyun_(singer)"
+    },
+    "Jungwoo": {
+      "file": "images/jungwoo.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20231006_Jungwoo_(NCT).jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jungwoo"
+    },
+    "Mark": {
+      "file": "images/mark.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Mark_Lee_in_2026.png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mark_(rapper)"
+    },
+    "Haechan": {
+      "file": "images/haechan.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Haechan_at_a_press_conference_(2025).png",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Haechan"
+    },
+    "Renjun": {
+      "file": "images/renjun.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20230815_Huang_Ren-jun.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Renjun"
+    },
+    "Jeno": {
+      "file": "images/jeno.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Jeno_at_a_press_conference_(2025).png",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jeno_(singer)"
+    },
+    "Jaemin": {
+      "file": "images/jaemin.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Jaemin_at_a_press_conference_(2025).png",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jaemin"
+    },
+    "Chenle": {
+      "file": "images/chenle.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:ZhongChenle-2023MelonMusicAwards.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇 (TV10)",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zhong_Chenle"
+    },
+    "Jisung": {
+      "file": "images/jisung.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Jisung_at_a_press_conference_(2025).png",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Park_Ji-sung_(singer)"
+    },
+    "Kun": {
+      "file": "images/kun.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Qian_Kun_during_fanmeeting_in_December_2019_03.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Bugaboo.TV",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ten_(singer)"
+    },
+    "Ten": {
+      "file": "images/ten.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Ten_Lee_%EB%B3%B4%EB%8A%94_%EB%9D%BC%EB%94%94%EC%98%A4_201124_04.png",
+      "license": "CC BY 3.0",
+      "artist": "SBS Radio 에라오",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ten_(singer)"
+    },
+    "Winwin": {
+      "file": "images/winwin.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Winwin_during_fanmeeting_in_December_2019_02.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Bugaboo.TV",
+      "wikipedia": "https://en.wikipedia.org/wiki/Winwin"
+    },
+    "Xiaojun": {
+      "file": "images/xiaojun.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Xiaojun_during_fanmeeting_in_December_2019_01.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Bugaboo.TV",
+      "wikipedia": "https://en.wikipedia.org/wiki/Xiaojun"
+    },
+    "Hendery": {
+      "file": "images/hendery.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Hendery_Wong_during_fanmeeting_in_December_2019.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Bugaboo.TV",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jeno_(singer)"
+    },
+    "Yangyang": {
+      "file": "images/yangyang.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Yangyang_at_Incheon_Airport200110.png",
+      "license": "CC BY-SA 3.0",
+      "artist": "NewsInstar",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ten_(singer)"
+    },
+    "Yeji": {
+      "file": "images/yeji.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:030226_Yeji_Incheon_Airport_departure_04.png",
+      "license": "CC BY 4.0",
+      "artist": "TV10 / Ten Asia",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yeji_(singer)"
+    },
+    "Lia": {
+      "file": "images/lia.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:18052026_ITZY_LIA_2.png",
+      "license": "CC BY 4.0",
+      "artist": "SBS Radio 에라오",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lia_(South_Korean_singer)"
+    },
+    "Ryujin": {
+      "file": "images/ryujin.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:071226_Ryujin_at_Nars_photocall.png",
+      "license": "CC BY 4.0",
+      "artist": "TV10 / Ten Asia",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ryujin_(rapper)"
+    },
+    "Chaeryeong": {
+      "file": "images/chaeryeong.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:251110_Lee_Chaeryeong_from_ITZY.png",
+      "license": "CC BY 4.0",
+      "artist": "티비텐 TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chaeryeong"
+    },
+    "Yuna": {
+      "file": "images/yuna.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Yuna_(cropped).png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yuna_(singer,_born_2003)"
+    },
+    "Miyeon": {
+      "file": "images/miyeon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:082726_Miyeon_at_The_Whoo_photocall_03.jpg",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Miyeon"
+    },
+    "Minnie": {
+      "file": "images/minnie.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Minnie_at_Owndays_popup_in_Plaza_Singapura_01_-_RSKY_-_20260611.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Robert Sim",
+      "wikipedia": "https://en.wikipedia.org/wiki/Minnie_(singer)"
+    },
+    "Soyeon": {
+      "file": "images/soyeon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:(4K)_(%EC%97%AC%EC%9E%90)%EC%95%84%EC%9D%B4%EB%93%A4_%EC%86%8C%EC%97%B0%EC%9D%98_%EB%B0%98%EC%A7%9D%EC%9D%B4%EB%8A%94_%EC%88%9C%EA%B0%84...%EC%A3%BC%EC%96%BC%EB%A6%AC_%EC%97%AC%EC%8B%A0_%EA%B0%95%EB%A6%BC_I_SOYEON_PhotoCall_03_(cropped).png",
+      "license": "CC BY 3.0",
+      "artist": "https://www.youtube.com/@_TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Soyeon"
+    },
+    "Yuqi": {
+      "file": "images/yuqi.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20230630_Song_Yu-qi.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yuqi"
+    },
+    "Shuhua": {
+      "file": "images/shuhua.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Shuhua_Yeh_portrait_at_TIFF_2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "K6ka",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shuhua"
+    },
+    "Yujin": {
+      "file": "images/yujin.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:03102026_IVE_YUJIN_Airport_Departure_18.jpg",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/An_Yu-jin"
+    },
+    "Gaeul": {
+      "file": "images/gaeul.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Gaeul_of_Ive_at_Senka_Pop-up_Event,_May_19,_2026_(1).png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Gaeul_(singer)"
+    },
+    "Rei": {
+      "file": "images/rei.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:29092026_IVE_REI_rom%27u_PhotoCall_8.jpg",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rei_(singer)"
+    },
+    "Wonyoung": {
+      "file": "images/wonyoung.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Jang_Won-young_at_the_Bulgari_Eclettica_event_in_Seoul,_May_12,_2026_(1).png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jang_Won-young"
+    },
+    "Liz": {
+      "file": "images/liz.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Liz_of_Ive,_July_19,_2026_(1).png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Liz_(South_Korean_singer)"
+    },
+    "Leeseo": {
+      "file": "images/leeseo.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Leeseo_of_Ive,_March_19,_2026_(3).png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Leeseo"
+    },
+    "Sakura": {
+      "file": "images/sakura.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20260110_Le_Sserafim%27s_Sakura_Miyawaki_01.png",
+      "license": "CC BY 4.0",
+      "artist": "티비텐 TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sakura_Miyawaki"
+    },
+    "Chaewon": {
+      "file": "images/chaewon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:240329_Kim_Chae-won_(1).jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kim_Chaewon"
+    },
+    "Yunjin": {
+      "file": "images/yunjin.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Huh_Yunjin_of_Le_Sserafim,_January_10,_2025.png",
+      "license": "CC BY 3.0",
+      "artist": "티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Huh_Yunjin"
+    },
+    "Kazuha": {
+      "file": "images/kazuha.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:26052026_LE_SSERAFIM_Kazuha_-_Photocall_@_CHANEL_M%C3%A9tiers_d%27art_3.jpg",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kazuha_(singer)"
+    },
+    "Eunchae": {
+      "file": "images/eunchae.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Hong_Eunchae_2026.jpg",
+      "license": "CC BY 4.0",
+      "artist": "David Lee",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hong_Eunchae"
+    },
+    "Minji": {
+      "file": "images/minji.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Minji_Olens_2024_FW_1.jpg",
+      "license": "CC BY 3.0",
+      "artist": "OLensglobal",
+      "wikipedia": "https://en.wikipedia.org/wiki/Minji_(singer)"
+    },
+    "Hanni": {
+      "file": "images/hanni.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Hanni_241022.png",
+      "license": "CC BY 3.0",
+      "artist": "TV Ten",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hanni_(singer)"
+    },
+    "Danielle": {
+      "file": "images/danielle.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:240910_NewJeans_Danielle.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Danielle_(singer)"
+    },
+    "Haerin": {
+      "file": "images/haerin.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:30082026_HAERIN_X_MARIE_CLAIRE_KOREA_8.png",
+      "license": "CC BY 4.0",
+      "artist": "Marie Claire Korea",
+      "wikipedia": "https://en.wikipedia.org/wiki/Haerin"
+    },
+    "Hyein": {
+      "file": "images/hyein.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Hyein_of_NewJeans,_July_26,_2024.png",
+      "license": "CC BY 3.0",
+      "artist": "티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hyein"
+    },
+    "Karina": {
+      "file": "images/karina.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Karina_at_Gimpo_Airport_on_April_22,_2026_03.png",
+      "license": "CC BY 4.0",
+      "artist": "티비텐 TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Karina_(South_Korean_singer)"
+    },
+    "Giselle": {
+      "file": "images/giselle.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Giselle_at_Incheon_Airport_on_March_4,_2026.jpg",
+      "license": "CC BY 4.0",
+      "artist": "티비텐 TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Giselle_(singer)"
+    },
+    "Winter": {
+      "file": "images/winter.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Winter_at_Incheon_Airport_on_July_10,_2026.png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Winter_(singer)"
+    },
+    "Ningning": {
+      "file": "images/ningning.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:03112026_Aespa_NingNing_Airport_Departure_16.png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ningning"
+    },
+    "Irene": {
+      "file": "images/irene.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:250320_%EB%A0%88%EB%93%9C%EB%B2%A8%EB%B2%B3_Irene_UGG_Photo_Call.jpg",
+      "license": "CC BY 3.0",
+      "artist": "티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Irene_(singer)"
+    },
+    "Seulgi": {
+      "file": "images/seulgi.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Kang_Seulgi_LONGCHAMP_2024.jpg",
+      "license": "CC BY 3.0",
+      "artist": "티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Seulgi"
+    },
+    "Wendy": {
+      "file": "images/wendy.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Red_Velvet_Wendy_2025-03-20.png",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇 티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Wendy_(singer)"
+    },
+    "Joy": {
+      "file": "images/joy.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:JOY_Park_Sooyoung.jpg",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Joy_(singer)"
+    },
+    "Yeri": {
+      "file": "images/yeri.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:240511_Red_Velvet_Yeri.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yeri_(singer)"
+    },
+    "Soobin": {
+      "file": "images/soobin.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Choi_Soo-bin_at_a_Dior_event_in_2025_02.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Soobin_(singer)"
+    },
+    "Yeonjun": {
+      "file": "images/yeonjun.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:2026-10-29_Yeonjun_in_Seoul_05_(cropped).jpg",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yeonjun"
+    },
+    "Beomgyu": {
+      "file": "images/beomgyu.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Beomgyu_at_Soribada_Awards_on_August_23,_2019.png",
+      "license": "CC BY 3.0",
+      "artist": "Dispatch",
+      "wikipedia": "https://en.wikipedia.org/wiki/Beomgyu"
+    },
+    "Taehyun": {
+      "file": "images/taehyun.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Kang_Taehyun_at_a_Dior_event,_April_18,_2025.png",
+      "license": "CC BY 3.0",
+      "artist": "https://www.youtube.com/@_TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Taehyun_(singer)"
+    },
+    "Huening Kai": {
+      "file": "images/huening-kai.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:HueningKai_at_Ferragamo_photocall,_August_2026_(1).jpg",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/HueningKai"
+    },
+    "Jungwon": {
+      "file": "images/jungwon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Jungwon_of_Enhypen,_October_7,_2024.png",
+      "license": "CC BY 3.0",
+      "artist": "티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sunghoon_(singer,_born_2002)"
+    },
+    "Heeseung": {
+      "file": "images/heeseung.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Heeseung_241107.jpg",
+      "license": "CC BY 3.0",
+      "artist": "TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Heeseung"
+    },
+    "Jay": {
+      "file": "images/jay.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:JAY_(ENHYPEN)_220624.jpg",
+      "license": "CC BY 3.0",
+      "artist": "mang2goon",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jay_Park"
+    },
+    "Jake": {
+      "file": "images/jake.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Sim_Jae-yun,_2022.jpg",
+      "license": "CC BY 3.0",
+      "artist": "SBS Radio",
+      "wikipedia": "https://en.wikipedia.org/wiki/Evan_(singer)"
+    },
+    "Sunghoon": {
+      "file": "images/sunghoon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Sunghoon_of_Enhypen,_January_10,_2026_(1).png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sunghoon_(singer,_born_2002)"
+    },
+    "Sunoo": {
+      "file": "images/sunoo.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:SUNOO_(ENHYPEN)_220624.jpg",
+      "license": "CC BY 3.0",
+      "artist": "mang2goon",
+      "wikipedia": "https://en.wikipedia.org/wiki/Enhypen"
+    },
+    "Ni-ki": {
+      "file": "images/ni-ki.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Ni-Ki_at_Love_Your_W_event_October_14_2024.png",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇 티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ni-Ki"
+    },
+    "Hongjoong": {
+      "file": "images/hongjoong.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Hongjoong_in_2024_(3)_04.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hongjoong"
+    },
+    "Seonghwa": {
+      "file": "images/seonghwa.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:2026-04-02_Seonghwa_for_Marie_Claire_Korea_02_(cropped).jpg",
+      "license": "CC BY 4.0",
+      "artist": "Marie Claire Korea",
+      "wikipedia": "https://en.wikipedia.org/wiki/Seonghwa"
+    },
+    "Yunho": {
+      "file": "images/yunho.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Yunho_in_June_2025.png",
+      "license": "CC BY 3.0",
+      "artist": "Marie Claire Korea",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jeong_Yun-ho"
+    },
+    "Yeosang": {
+      "file": "images/yeosang.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:2025-12-12_ATEEZ_at_Gimpo_International_Airport_05_(cropped).jpg",
+      "license": "CC BY 4.0",
+      "artist": "티비텐 TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yeosang"
+    },
+    "San": {
+      "file": "images/san.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:260228_ATEEZ_Choi_San_@_Dolce_%26_Gabbana_FW_26.27_Show_in_Milan_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "sublimitas viii",
+      "wikipedia": "https://en.wikipedia.org/wiki/San_(singer)"
+    },
+    "Mingi": {
+      "file": "images/mingi.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Mingi_(ATEEZ)_in_October_2024.png",
+      "license": "CC BY 3.0",
+      "artist": "Marie Claire Korea",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mingi_(rapper)"
+    },
+    "Wooyoung": {
+      "file": "images/wooyoung.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Wooyoung_(Ateez)_in_February_2026.png",
+      "license": "CC BY 4.0",
+      "artist": "TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jung_Wooyoung"
+    },
+    "Jongho": {
+      "file": "images/jongho.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:240803_Jongho_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "pinkllamanade",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jongho"
+    },
+    "Hyunsuk": {
+      "file": "images/hyunsuk.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Choi-Hyunsuk-MarieClaireKorea-2025.png",
+      "license": "CC BY 3.0",
+      "artist": "Marie Claire Korea",
+      "wikipedia": "https://en.wikipedia.org/wiki/Choi_Hyun-suk"
+    },
+    "Jihoon": {
+      "file": "images/jihoon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20230805_TREASURE_(%ED%8A%B8%EB%A0%88%EC%A0%80)_%EC%A7%80%ED%9B%88.jpg",
+      "license": "CC BY 3.0",
+      "artist": "SBS Radio",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jihoon"
+    },
+    "Yoshi": {
+      "file": "images/yoshi.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:230428_TREASURE(%ED%8A%B8%EB%A0%88%EC%A0%80)_Yoshi_ICN.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇 TENASIA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Treasure_(band)"
+    },
+    "Junkyu": {
+      "file": "images/junkyu.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20230805_TREASURE_(%ED%8A%B8%EB%A0%88%EC%A0%80)_%EC%A4%80%EA%B7%9C.jpg",
+      "license": "CC BY 3.0",
+      "artist": "SBS Radio",
+      "wikipedia": "https://en.wikipedia.org/wiki/Treasure_(band)"
+    },
+    "Jaehyuk": {
+      "file": "images/jaehyuk.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:230707_TREASURE(%ED%8A%B8%EB%A0%88%EC%A0%80)_Jaehyuk_in_Incheon_Airport.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇 TENASIA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Baekseok_Arts_University"
+    },
+    "Asahi": {
+      "file": "images/asahi.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:230806_TREASURE(%ED%8A%B8%EB%A0%88%EC%A0%80)_Asahi_on_radio.jpg",
+      "license": "CC BY 3.0",
+      "artist": "SBS Radio",
+      "wikipedia": "https://en.wikipedia.org/wiki/Treasure_(band)"
+    },
+    "Kim Doyoung": {
+      "file": "images/kim-doyoung.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:230707_TREASURE(%ED%8A%B8%EB%A0%88%EC%A0%80)_Doyoung_in_Incheon_Airport.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇 TENASIA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Treasure_(band)"
+    },
+    "Haruto": {
+      "file": "images/haruto.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:230707_TREASURE(%ED%8A%B8%EB%A0%88%EC%A0%80)_Haruto_in_Incheon_Airport.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇 TENASIA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Treasure_(band)"
+    },
+    "Jeongwoo": {
+      "file": "images/jeongwoo.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:230806_TREASURE(%ED%8A%B8%EB%A0%88%EC%A0%80)_Jeongwoo_on_radio.jpg",
+      "license": "CC BY 3.0",
+      "artist": "SBS Radio",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hidden_Singer_(South_Korean_TV_series)"
+    },
+    "Junghwan": {
+      "file": "images/junghwan.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:230707_TREASURE(%ED%8A%B8%EB%A0%88%EC%A0%80)_Junghwan_ICN.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇 TENASIA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jung-hwan"
+    },
+    "Onew": {
+      "file": "images/onew.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Onew_Percent_Showcase_2025_2.jpg",
+      "license": "CC BY 3.0",
+      "artist": "티비텐 https://www.youtube.com/@_TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Onew"
+    },
+    "Key": {
+      "file": "images/key.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Key_in_November_2025.png",
+      "license": "CC BY 4.0",
+      "artist": "TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Key_(entertainer)"
+    },
+    "Minho": {
+      "file": "images/minho.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:2025-09-26_Choi_Min-ho_for_Marie_Claire_Korea_02_(cropped).jpg",
+      "license": "CC BY 4.0",
+      "artist": "Marie Claire Korea",
+      "wikipedia": "https://en.wikipedia.org/wiki/Choi_Min-ho"
+    },
+    "Taemin": {
+      "file": "images/taemin.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:TAEMIN_AT_BST_HYDE_PARK_FESTIVAL(260729).png",
+      "license": "CC BY 3.0",
+      "artist": "marie claire korea",
+      "wikipedia": "https://en.wikipedia.org/wiki/Taemin"
+    },
+    "Leeteuk": {
+      "file": "images/leeteuk.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Leeteuk_Incheon_airport_20191108.png",
+      "license": "CC BY 3.0",
+      "artist": "Dispatch",
+      "wikipedia": "https://en.wikipedia.org/wiki/Leeteuk"
+    },
+    "Heechul": {
+      "file": "images/heechul.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Heechul_Matching_Survival.png",
+      "license": "CC BY 3.0",
+      "artist": "NewsInStar",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kim_Hee-chul"
+    },
+    "Yesung": {
+      "file": "images/yesung.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Yesung_from_%22My_Korean_Teacher%22_at_Opening_Ceremony_of_the_Tokyo_International_Film_Festival_2016_(32801121644).jpg",
+      "license": "CC BY 2.0",
+      "artist": "Dick Thomas Johnson from Tokyo, Japan",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yesung"
+    },
+    "Shindong": {
+      "file": "images/shindong.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:170829_%EC%8B%A0%EB%8F%99.jpg",
+      "license": "CC BY 4.0",
+      "artist": "신동의품격",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shindong"
+    },
+    "Eunhyuk": {
+      "file": "images/eunhyuk.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:180502_%EC%9D%80%ED%98%81.jpg",
+      "license": "CC BY 3.0",
+      "artist": "NINE STARS",
+      "wikipedia": "https://en.wikipedia.org/wiki/Eunhyuk"
+    },
+    "Siwon": {
+      "file": "images/siwon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:240813_Choi_Si-won.png",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Choi_Si-won"
+    },
+    "Donghae": {
+      "file": "images/donghae.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:171115_%EC%8A%88%ED%8D%BC%EC%A3%BC%EB%8B%88%EC%96%B4_%EB%8F%99%ED%95%B4.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Daegil yoo",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lee_Donghae"
+    },
+    "Ryeowook": {
+      "file": "images/ryeowook.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:190709_%EC%8A%88%ED%8D%BC%EC%A3%BC%EB%8B%88%EC%96%B4_%EB%A0%A4%EC%9A%B1_(2).jpg",
+      "license": "CC BY 3.0",
+      "artist": "NewsInStar",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kim_Ryeo-wook"
+    },
+    "Kyuhyun": {
+      "file": "images/kyuhyun.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:190919_%EA%B7%9C%ED%98%84_(2)_(cropped).jpg",
+      "license": "CC BY 3.0",
+      "artist": "디스패치",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cho_Kyu-hyun"
+    },
+    "CL": {
+      "file": "images/cl.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:CL_%EC%8A%A4%ED%83%80%EC%9D%BC_%EC%96%B4%EC%9B%8C%EC%A6%88_2024_(1).jpg",
+      "license": "CC BY 3.0",
+      "artist": "티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/CL_(rapper)"
+    },
+    "Bom": {
+      "file": "images/bom.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Park_Bom_at_2010_Melon_Music_Awards.jpg",
+      "license": "CC BY 2.0",
+      "artist": "Kiyoung Kim",
+      "wikipedia": "https://en.wikipedia.org/wiki/Park_Bom"
+    },
+    "Dara": {
+      "file": "images/dara.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Sandara_Park_SHURINK_HOME_3.jpg",
+      "license": "CC BY 3.0",
+      "artist": "티비텐 TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sandara_Park"
+    },
+    "Minzy": {
+      "file": "images/minzy.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Minzy_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "덕후는 사진을 남긴다",
+      "wikipedia": "https://en.wikipedia.org/wiki/Minzy"
+    },
+    "Chorong": {
+      "file": "images/chorong.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:ParkChorong2020.jpg",
+      "license": "CC BY 4.0",
+      "artist": "edpanda0419",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chorong"
+    },
+    "Bomi": {
+      "file": "images/bomi.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:YoonBomi2020.jpg",
+      "license": "CC BY 4.0",
+      "artist": "redpanda0419",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yoon_Bo-mi"
+    },
+    "Eunji": {
+      "file": "images/eunji.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Jung_Eun-ji_in_December_2025.png",
+      "license": "CC BY 4.0",
+      "artist": "TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jung_Eun-ji"
+    },
+    "Namjoo": {
+      "file": "images/namjoo.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:190118_Kim_Nam-joo_Music_Bank.jpg",
+      "license": "CC BY 4.0",
+      "artist": "8500namjoo",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kim_Nam-joo_(singer)"
+    },
+    "Hayoung": {
+      "file": "images/hayoung.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Oh_Hayoung_@_2025_SS_Seoul_Fashion_Week,_September_3,_2024_05.png",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Oh_Ha-young"
+    },
+    "Sowon": {
+      "file": "images/sowon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Kim_So-won_December_2019_(3x4_cropped).jpg",
+      "license": "CC BY 4.0",
+      "artist": "친한친구",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kim_So-won"
+    },
+    "Yerin": {
+      "file": "images/yerin.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Yerin_September_2024_(3x4_cropped).jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yerin_(entertainer)"
+    },
+    "Eunha": {
+      "file": "images/eunha.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Eunha_August_2024_(3x4_cropped).jpg",
+      "license": "CC BY 3.0",
+      "artist": "티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Eunha_(singer)"
+    },
+    "Yuju": {
+      "file": "images/yuju.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Yuju_September_2024_(3x4_cropped).jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yuju_(singer)"
+    },
+    "SinB": {
+      "file": "images/sinb.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:SinB_August_2024_(3x4_cropped).jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/SinB"
+    },
+    "Umji": {
+      "file": "images/umji.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Umji_August_2024_(3x4_cropped).jpg",
+      "license": "CC BY 3.0",
+      "artist": "티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Umji"
+    },
+    "Jiwoong": {
+      "file": "images/jiwoong.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Kim_Ji-woong_Blue_Paradise_showcase_-_Feb_2025.png",
+      "license": "CC BY 3.0",
+      "artist": "TV10 티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kim_Ji-woong"
+    },
+    "Zhang Hao": {
+      "file": "images/zhang-hao.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Zhang_Hao_at_Incheon_Airport_-_May_2025_-_2.png",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇 티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zhang_Hao_(singer)"
+    },
+    "Hanbin": {
+      "file": "images/hanbin.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Sung_Han_Bin_June_10_2025.png",
+      "license": "CC BY 3.0",
+      "artist": "Marie Claire Korea",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sung_Han-bin"
+    },
+    "Matthew": {
+      "file": "images/matthew.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:230513_Matthew_Seok.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zhang_Hao_(singer)"
+    },
+    "Taerae": {
+      "file": "images/taerae.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:230513_Kim_Tae-rae_(%EA%B9%80%ED%83%9C%EB%9E%98).jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Street_Woman_Fighter_2"
+    },
+    "Ricky": {
+      "file": "images/ricky.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Ricky_(singer).jpg",
+      "license": "CC BY 3.0",
+      "artist": "TV10 티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ricky_Shen"
+    },
+    "Gyuvin": {
+      "file": "images/gyuvin.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:230513_Kim_Gyu-vin_(%EA%B9%80%EA%B7%9C%EB%B9%88).jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zhang_Hao_(singer)"
+    },
+    "Gunwook": {
+      "file": "images/gunwook.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:230513_Park_Gun-wook_(%EB%B0%95%EA%B1%B4%EC%9A%B1).jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Music_programs_of_South_Korea"
+    },
+    "Han Yujin": {
+      "file": "images/han-yujin.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Han_Yu-jin_at_the_Hanlim_Arts_High_School_Graduation_Ceremony,_January_8,_2026.jpg",
+      "license": "CC BY 4.0",
+      "artist": "티비텐 TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Han_Yu-jin"
+    },
+    "Jay B": {
+      "file": "images/jay-b.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Siam_Center_x_JAY_B_The_2nd_Exhibition_in_Bangkok_press_conference,_13_January_2025_02_(cropped).png",
+      "license": "CC BY 3.0",
+      "artist": "THHeadline",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jay_B"
+    },
+    "Mark Tuan": {
+      "file": "images/mark-tuan.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Mark_Tuan_at_ShuDaxia_event,_March_2,_2024_03.png",
+      "license": "CC BY 3.0",
+      "artist": "THHeadline",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mark_Tuan"
+    },
+    "Jackson": {
+      "file": "images/jackson.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Jackson_Wang_interviewed_for_POVJOV_02.png",
+      "license": "CC BY 3.0",
+      "artist": "Narasi",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jackson_Wang"
+    },
+    "Jinyoung": {
+      "file": "images/jinyoung.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Park_Jin-young_at_Brunello_Cucinelli_Photocall,_23_October_2025_04.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Park_Jin-young"
+    },
+    "Youngjae": {
+      "file": "images/youngjae.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Choi_Youngjae_at_Incheon_airport,_16_June_2025_01.png",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Choi_Young-jae"
+    },
+    "BamBam": {
+      "file": "images/bambam.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:BamBam_for_Samsonite_15th_anniversary,_10_March_2025_06.png",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/BamBam_(singer)"
+    },
+    "Yugyeom": {
+      "file": "images/yugyeom.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Yugyeom_for_Marie_Claire_Korea_June_2024_issue_01.png",
+      "license": "CC BY 3.0",
+      "artist": "Marie Claire Korea",
+      "wikipedia": "https://en.wikipedia.org/wiki/Yugyeom"
+    },
+    "Shownu": {
+      "file": "images/shownu.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Shownu_at_Delvaux_in_May_2023.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shownu"
+    },
+    "Minhyuk": {
+      "file": "images/minhyuk.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Lee_Min-hyuk_at_Old_School_Public_Broadcasting_in_October_2016.jpg",
+      "license": "CC BY 4.0",
+      "artist": "Monsta x",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lee_Min-hyuk_(singer,_born_1993)"
+    },
+    "Kihyun": {
+      "file": "images/kihyun.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:190424_Kihyun_The_Fact_Music_Awards_(3)_(derived).jpg",
+      "license": "CC BY 3.0",
+      "artist": "NewsInStar",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kihyun"
+    },
+    "Hyungwon": {
+      "file": "images/hyungwon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:2025-05-28_Hyungwon_at_Gimpo_International_Airport_02_(cropped).jpg",
+      "license": "CC BY 4.0",
+      "artist": "티비텐 TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hyungwon"
+    },
+    "Joohoney": {
+      "file": "images/joohoney.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:171104_%EC%A3%BC%ED%97%8C_02.jpg",
+      "license": "CC BY 4.0",
+      "artist": "http://tojooheon.tistory.com/",
+      "wikipedia": "https://en.wikipedia.org/wiki/Joohoney"
+    },
+    "I.M": {
+      "file": "images/i-m.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:I.M_at_Diesel_in_July_2024.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/I.M"
+    },
+    "Yoon": {
+      "file": "images/yoon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Kang_Seung-yoon_for_Marie_Claire_Korea_210702.png",
+      "license": "CC BY 3.0",
+      "artist": "Marie Claire Korea",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kang_Seung-yoon"
+    },
+    "Jinu": {
+      "file": "images/jinu.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:180720_%EC%9B%8C%ED%84%B0%EB%B0%A4_%ED%94%84%EB%9D%BC%EC%9D%B4%EB%8D%B0%EC%9D%B4.jpg",
+      "license": "CC BY 4.0",
+      "artist": "Pinkpop!",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kim_Jin-woo_(musician)"
+    },
+    "Hoony": {
+      "file": "images/hoony.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:180819_%EC%9D%B4%EC%8A%B9%ED%9B%88_EVERYWHERE_TOUR_IN_SEOUL_(cropped).jpg",
+      "license": "CC BY 4.0",
+      "artist": "Hoony Story",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lee_Seung-hoon_(rapper)"
+    },
+    "Mino": {
+      "file": "images/mino.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:180415_%EC%9C%84%EB%84%88_%EC%97%AC%EC%9D%98%EB%8F%84_%ED%8C%AC%EC%8B%B8_4.jpg",
+      "license": "CC BY 4.0",
+      "artist": "BITTER CHOCOLATE",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mino_(rapper)"
+    },
+    "Bobby": {
+      "file": "images/bobby.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:180818_iKON_2018_Continue_Tour_in_Seoul_%EB%B0%94%EB%B9%84_05_crop.jpg",
+      "license": "CC BY 4.0",
+      "artist": "IS15",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bobby_(rapper)"
+    },
+    "Jinhwan": {
+      "file": "images/jinhwan.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:180128_%EC%95%84%EC%9D%B4%EC%BD%98_%EC%9E%A0%EC%8B%A4_%ED%8C%AC%EC%8B%B8%EC%9D%B8%ED%9A%8C_%EA%B9%80%EC%A7%84%ED%99%98_2.jpg",
+      "license": "CC BY 4.0",
+      "artist": "IS15",
+      "wikipedia": "https://en.wikipedia.org/wiki/IKon"
+    },
+    "Yunhyeong": {
+      "file": "images/yunhyeong.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Song_Yun-hyeong_-_2016_Gaon_Chart_K-pop_Awards_red_carpet.jpg",
+      "license": "CC BY 4.0",
+      "artist": "shaq32",
+      "wikipedia": "https://en.wikipedia.org/wiki/IKon"
+    },
+    "Donghyuk": {
+      "file": "images/donghyuk.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Kim_Donghyuk.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "YG ent",
+      "wikipedia": "https://en.wikipedia.org/wiki/IKon"
+    },
+    "Ju-ne": {
+      "file": "images/ju-ne.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Koo_Jun-hoe_-_2016_Gaon_Chart_K-pop_Awards_red_carpet.jpg",
+      "license": "CC BY 4.0",
+      "artist": "shaq32",
+      "wikipedia": "https://en.wikipedia.org/wiki/Koo_Jun-hoe"
+    },
+    "Chanwoo": {
+      "file": "images/chanwoo.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Jung_Chan-woo_-_2016_Gaon_Chart_K-pop_Awards_red_carpet.jpg",
+      "license": "CC BY 4.0",
+      "artist": "shaq32",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jung_Chan-woo_(singer)"
+    },
+    "JiU": {
+      "file": "images/jiu.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20240223_Dreamcatcher_Offenbach_concert_02_JiU.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Robbie Klinkenberg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dreamcatcher_(group)"
+    },
+    "SuA": {
+      "file": "images/sua.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20240223_Dreamcatcher_Offenbach_concert_48_SuA.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Robbie Klinkenberg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dreamcatcher_(group)"
+    },
+    "Siyeon": {
+      "file": "images/siyeon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20240223_Dreamcatcher_Offenbach_concert_30_Siyeon.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Robbie Klinkenberg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dreamcatcher_(group)"
+    },
+    "Handong": {
+      "file": "images/handong.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20240223_Dreamcatcher_Offenbach_concert_47_Handong.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Robbie Klinkenberg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dreamcatcher_(group)"
+    },
+    "Yoohyeon": {
+      "file": "images/yoohyeon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20240223_Dreamcatcher_Offenbach_concert_28_Yoohyeon.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Robbie Klinkenberg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dreamcatcher_(group)"
+    },
+    "Dami": {
+      "file": "images/dami.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20240223_Dreamcatcher_Offenbach_concert_43_Dami.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Robbie Klinkenberg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dreamcatcher_(group)"
+    },
+    "Gahyeon": {
+      "file": "images/gahyeon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20240223_Dreamcatcher_Offenbach_concert_12_Gahyeon.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Robbie Klinkenberg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dreamcatcher_(group)"
+    },
+    "Lily": {
+      "file": "images/lily.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:NMIXX_in_Oakland_-_Lily_focus.jpg",
+      "license": "CC BY 4.0",
+      "artist": "David Lee",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lily_(singer,_born_2002)"
+    },
+    "Haewon": {
+      "file": "images/haewon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Haewon_for_Marie_Claire_Korea.jpg",
+      "license": "CC BY 3.0",
+      "artist": "Marie Claire Korea",
+      "wikipedia": "https://en.wikipedia.org/wiki/Haewon_(singer)"
+    },
+    "Sullyoon": {
+      "file": "images/sullyoon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Sullyoon_in_September_2026.png",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sullyoon"
+    },
+    "BAE": {
+      "file": "images/bae.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:221013_Bae_(NMIXX)_Airport_Departure.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Baek_A-yeon"
+    },
+    "Jiwoo": {
+      "file": "images/jiwoo.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:11092026_Jiwoo_NMIXX_Airport_Departure_1.jpg",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nmixx"
+    },
+    "Kyujin": {
+      "file": "images/kyujin.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:11092026_Kyujin_NMIXX_Airport_Departure_1.jpg",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nmixx"
+    },
+    "Ruka": {
+      "file": "images/ruka.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Ruka_at_KLIA_20-06-2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Farouk Azim",
+      "wikipedia": "https://en.wikipedia.org/wiki/Babymonster"
+    },
+    "Pharita": {
+      "file": "images/pharita.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Pharita_Summer_Sonic_2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Farouk Azim",
+      "wikipedia": "https://en.wikipedia.org/wiki/Babymonster"
+    },
+    "Asa": {
+      "file": "images/asa.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:BABYMONSTER_ASA_BANILA_CO.png",
+      "license": "CC BY 4.0",
+      "artist": "티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Babymonster"
+    },
+    "Ahyeon": {
+      "file": "images/ahyeon.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Ahyeon_Summer_Sonic_2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Farouk Azim",
+      "wikipedia": "https://en.wikipedia.org/wiki/Babymonster"
+    },
+    "Rami": {
+      "file": "images/rami.png",
+      "source": "https://ygfamily.com/en/artists/babymonster/profile",
+      "image_url": "https://ygfamily.com/contents/images/2024/11/rami_1.jpg",
+      "license": "Official profile photo; all rights reserved",
+      "artist": "YG Entertainment"
+    },
+    "Rora": {
+      "file": "images/rora.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Rora_Summer_Sonic_2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Farouk Azim",
+      "wikipedia": "https://en.wikipedia.org/wiki/Babymonster"
+    },
+    "Chiquita": {
+      "file": "images/chiquita.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Chiquita_at_KLIA_20-06-2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Farouk Azim",
+      "wikipedia": "https://en.wikipedia.org/wiki/Babymonster"
+    },
+    "Sangyeon": {
+      "file": "images/sangyeon.png",
+      "source": "https://theboyz.jp/s/n61/page/re_member",
+      "image_url": "https://theboyz.jp/images/4/cf7/186af1db4c9b0f3dad58452c3456f-11.jpg",
+      "license": "Official profile photo; all rights reserved",
+      "artist": "THE BOYZ / Sony Music Solutions"
+    },
+    "Jacob": {
+      "file": "images/jacob.png",
+      "source": "https://theboyz.jp/s/n61/page/re_member",
+      "image_url": "https://theboyz.jp/images/4/47a/d678e129f5011e6ddaf06d05a55d3-11.jpg",
+      "license": "Official profile photo; all rights reserved",
+      "artist": "THE BOYZ / Sony Music Solutions"
+    },
+    "Younghoon": {
+      "file": "images/younghoon.png",
+      "source": "https://theboyz.jp/s/n61/page/re_member",
+      "image_url": "https://theboyz.jp/images/4/ed7/d072b01325fb108660653e4f19c4a-11.jpg",
+      "license": "Official profile photo; all rights reserved",
+      "artist": "THE BOYZ / Sony Music Solutions"
+    },
+    "Hyunjae": {
+      "file": "images/hyunjae.png",
+      "source": "https://theboyz.jp/s/n61/page/re_member",
+      "image_url": "https://theboyz.jp/images/4/98d/515521b7209847e2098fcc7534764-11.jpg",
+      "license": "Official profile photo; all rights reserved",
+      "artist": "THE BOYZ / Sony Music Solutions"
+    },
+    "Juyeon": {
+      "file": "images/juyeon.png",
+      "source": "https://theboyz.jp/s/n61/page/re_member",
+      "image_url": "https://theboyz.jp/images/4/56d/6fcabdf1b1f70fc61c578cdd59a58-11.jpg",
+      "license": "Official profile photo; all rights reserved",
+      "artist": "THE BOYZ / Sony Music Solutions"
+    },
+    "Kevin": {
+      "file": "images/kevin.png",
+      "source": "https://theboyz.jp/s/n61/page/re_member",
+      "image_url": "https://theboyz.jp/images/4/e33/7ef81b84a621854fa3fda3f3698ec-11.jpg",
+      "license": "Official profile photo; all rights reserved",
+      "artist": "THE BOYZ / Sony Music Solutions"
+    },
+    "New": {
+      "file": "images/new.png",
+      "source": "https://dbkpop.com/2020/02/10/the-boyz-reveal-concept-photos-hd-hr/",
+      "image_url": "https://dbkpop.com/wp-content/uploads/2020/02/the_boyz_reveal_concept_new-1333x2000.jpg",
+      "license": "Official concept photo; all rights reserved",
+      "artist": "THE BOYZ / Cre.ker Entertainment"
+    },
+    "Q": {
+      "file": "images/q.png",
+      "source": "https://theboyz.jp/s/n61/page/re_member",
+      "image_url": "https://theboyz.jp/images/4/928/e070151f961c9c8326be4f18f1e00-11.jpg",
+      "license": "Official profile photo; all rights reserved",
+      "artist": "THE BOYZ / Sony Music Solutions"
+    },
+    "Juhaknyeon": {
+      "file": "images/juhaknyeon.png",
+      "source": "https://dbkpop.com/2020/02/10/the-boyz-reveal-concept-photos-hd-hr/",
+      "image_url": "https://dbkpop.com/wp-content/uploads/2020/02/the_boyz_reveal_concept_juhaknyeon-1333x2000.jpg",
+      "license": "Official concept photo; all rights reserved",
+      "artist": "THE BOYZ / Cre.ker Entertainment"
+    },
+    "Sunwoo": {
+      "file": "images/sunwoo.png",
+      "source": "https://theboyz.jp/s/n61/page/re_member",
+      "image_url": "https://theboyz.jp/images/4/3ae/98e7acedc694275d1dfa3a6ef92dc-11.jpg",
+      "license": "Official profile photo; all rights reserved",
+      "artist": "THE BOYZ / Sony Music Solutions"
+    },
+    "Eric": {
+      "file": "images/eric.png",
+      "source": "https://theboyz.jp/s/n61/page/re_member",
+      "image_url": "https://theboyz.jp/images/4/b77/2b729d7c39aad6c5f4de35d637d72-11.jpg",
+      "license": "Official profile photo; all rights reserved",
+      "artist": "THE BOYZ / Sony Music Solutions"
+    },
+    "BoA": {
+      "file": "images/boa.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:180417_%EB%B3%B4%EC%95%84_03_(cropped)_02.png",
+      "license": "CC BY 3.0",
+      "artist": "dispatchsns",
+      "wikipedia": "https://en.wikipedia.org/wiki/BoA"
+    },
+    "Rain": {
+      "file": "images/rain.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Rain_(entertainer)_in_March_2026.png",
+      "license": "CC BY 4.0",
+      "artist": "TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rain_(entertainer)"
+    },
+    "PSY": {
+      "file": "images/psy.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:PSY_EMTV_logo_27_(8198008711).jpg",
+      "license": "CC BY-SA 2.0",
+      "artist": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+      "wikipedia": "https://en.wikipedia.org/wiki/Psy"
+    },
+    "Sunmi": {
+      "file": "images/sunmi.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20230720_Lee_Sunmi_on_July_2023_01.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Sunmi"
+    },
+    "Chungha": {
+      "file": "images/chungha.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:CHUNG_HA_Shark_Ninja_PhotoCall_1.jpg",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇 TV10",
+      "wikipedia": "https://en.wikipedia.org/wiki/Chung_Ha"
+    },
+    "Kang Daniel": {
+      "file": "images/kang-daniel.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Kang_Daniel_at_Music_Bank_-_2024-09-26.png",
+      "license": "CC BY 3.0",
+      "artist": "TV10 티비텐",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kang_Daniel"
+    },
+    "Zico": {
+      "file": "images/zico.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Zico_2017_Monster_5_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "artist": "Bonnielou2013",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zico_(footballer)"
+    },
+    "Jay Park": {
+      "file": "images/jay-park.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Jay_Park,_2026.jpg",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jay_Park"
+    },
+    "Crush": {
+      "file": "images/crush.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:190706_%EC%A7%9D%EA%BF%8D_%ED%8A%B9%EC%A7%91!_%EB%B9%84%EC%99%80%EC%9D%B4X%ED%81%AC%EB%9F%AC%EC%89%AC,_%EC%8A%A4%EC%9B%A9%EB%84%98%EC%B9%98%EB%8A%94_%EB%B8%8C%EC%9D%B4_(KBS_%ED%95%B4%ED%94%BC%ED%88%AC%EA%B2%8C%EB%8D%944_%EC%B6%9C%EA%B7%BC%EA%B8%B8)_1m_31s.jpg",
+      "license": "CC BY 3.0",
+      "artist": "NewsInStar",
+      "wikipedia": "https://en.wikipedia.org/wiki/Crush_(singer)"
+    },
+    "Dean": {
+      "file": "images/dean.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:DEAN,_Joombas_Music_Group_artist.png",
+      "license": "CC BY-SA 3.0",
+      "artist": "Jae Chung (JDZ)",
+      "wikipedia": "https://en.wikipedia.org/wiki/Olivia_Dean"
+    },
+    "Hyuna": {
+      "file": "images/hyuna.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:20230720_Kim_HyunA_in_July_2023_01_(cropped).png",
+      "license": "CC BY 3.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hyuna"
+    },
+    "Woodz": {
+      "file": "images/woodz.png",
+      "image_page": "https://commons.wikimedia.org/wiki/File:083126_Woodz_at_the_2026_Brand_of_the_Year_Awards_05.jpg",
+      "license": "CC BY 4.0",
+      "artist": "K-POPIT 케이팝잇",
+      "wikipedia": "https://en.wikipedia.org/wiki/Woodz"
+    }
+  }
+}
