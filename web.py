@@ -263,9 +263,49 @@ def render_page(game):
   .unknown {{ background: #3b4152; }}
   .empty {{ color: #9aa3b2; }}
   @media (max-width: 600px) {{
-    .guess-body {{ flex-direction: column; }}
-    .photo {{ width: 100%; max-width: 220px; }}
+    main {{
+      padding: 14px;
+    }}
+
+    h1 {{
+      font-size: 25px;
+    }}
+
+    .guess-form {{
+      flex-direction: column;
+    }}
+
+    .guess-form input,
+    .guess-form button,
+    form button {{
+      width: 100%;
+      min-height: 48px;
+    }}
+
+    .guess-body {{
+      flex-direction: column;
+    }}
+
+    .photo {{
+      width: 100%;
+      max-width: 180px;
+      height: 180px;
+    }}
+
+    .cards {{
+      width: 100%;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }}
+
+    .card {{
+      min-height: 85px;
+    }}
+
+    .card .value {{
+      font-size: 14px;
+    }}
   }}
+
 </style>
 </head>
 <body>
